@@ -1,0 +1,859 @@
+{
+  "raw_shape": [
+    9471,
+    17
+  ],
+  "n_records": 9357,
+  "n_attributes": 15,
+  "date_start": "2004-03-10 18:00:00",
+  "date_end": "2005-04-04 14:00:00",
+  "duplicates": 0,
+  "dup_timestamps": 0,
+  "gaps_in_time": 0,
+  "device_off_rows": 366,
+  "missing": {
+    "CO(GT)": 1683,
+    "PT08.S1(CO)": 366,
+    "NMHC(GT)": 8443,
+    "C6H6(GT)": 366,
+    "PT08.S2(NMHC)": 366,
+    "NOx(GT)": 1639,
+    "PT08.S3(NOx)": 366,
+    "NO2(GT)": 1642,
+    "PT08.S4(NO2)": 366,
+    "PT08.S5(O3)": 366,
+    "T": 366,
+    "RH": 366,
+    "AH": 366
+  },
+  "missing_pct": {
+    "CO(GT)": 18.0,
+    "PT08.S1(CO)": 3.9,
+    "NMHC(GT)": 90.2,
+    "C6H6(GT)": 3.9,
+    "PT08.S2(NMHC)": 3.9,
+    "NOx(GT)": 17.5,
+    "PT08.S3(NOx)": 3.9,
+    "NO2(GT)": 17.5,
+    "PT08.S4(NO2)": 3.9,
+    "PT08.S5(O3)": 3.9,
+    "T": 3.9,
+    "RH": 3.9,
+    "AH": 3.9
+  },
+  "nmhc_last_valid": "2004-05-01 00:00:00",
+  "co_stuck": 57,
+  "clean_rows": 8991,
+  "clean_missing_after": {
+    "CO(GT)": 1647,
+    "NOx(GT)": 1595,
+    "NO2(GT)": 1598,
+    "C6H6(GT)": 0,
+    "PT08.S1(CO)": 0,
+    "PT08.S2(NMHC)": 0,
+    "PT08.S3(NOx)": 0,
+    "PT08.S4(NO2)": 0,
+    "PT08.S5(O3)": 0,
+    "T": 0,
+    "RH": 0,
+    "AH": 0
+  },
+  "stats": {
+    "CO(GT)": {
+      "mean": 2.13,
+      "median": 1.8,
+      "std": 1.44,
+      "min": 0.1,
+      "max": 11.9,
+      "skew": 1.36
+    },
+    "C6H6(GT)": {
+      "mean": 10.08,
+      "median": 8.2,
+      "std": 7.45,
+      "min": 0.1,
+      "max": 63.7,
+      "skew": 1.36
+    },
+    "NOx(GT)": {
+      "mean": 242.19,
+      "median": 178.0,
+      "std": 206.31,
+      "min": 2.0,
+      "max": 1479.0,
+      "skew": 1.69
+    },
+    "NO2(GT)": {
+      "mean": 112.15,
+      "median": 109.0,
+      "std": 47.63,
+      "min": 2.0,
+      "max": 333.0,
+      "skew": 0.57
+    },
+    "PT08.S1(CO)": {
+      "mean": 1099.83,
+      "median": 1063.0,
+      "std": 217.08,
+      "min": 647.0,
+      "max": 2040.0,
+      "skew": 0.76
+    },
+    "PT08.S2(NMHC)": {
+      "mean": 939.15,
+      "median": 909.0,
+      "std": 266.83,
+      "min": 383.0,
+      "max": 2214.0,
+      "skew": 0.56
+    },
+    "PT08.S3(NOx)": {
+      "mean": 835.49,
+      "median": 806.0,
+      "std": 256.82,
+      "min": 322.0,
+      "max": 2683.0,
+      "skew": 1.1
+    },
+    "PT08.S4(NO2)": {
+      "mean": 1456.26,
+      "median": 1463.0,
+      "std": 346.21,
+      "min": 551.0,
+      "max": 2775.0,
+      "skew": 0.21
+    },
+    "PT08.S5(O3)": {
+      "mean": 1022.91,
+      "median": 963.0,
+      "std": 398.48,
+      "min": 221.0,
+      "max": 2523.0,
+      "skew": 0.63
+    },
+    "T": {
+      "mean": 18.32,
+      "median": 17.8,
+      "std": 8.83,
+      "min": -1.9,
+      "max": 44.6,
+      "skew": 0.31
+    },
+    "RH": {
+      "mean": 49.23,
+      "median": 49.6,
+      "std": 17.32,
+      "min": 9.2,
+      "max": 88.7,
+      "skew": -0.04
+    },
+    "AH": {
+      "mean": 1.03,
+      "median": 1.0,
+      "std": 0.4,
+      "min": 0.18,
+      "max": 2.23,
+      "skew": 0.25
+    }
+  },
+  "co_peak_hours": [
+    19,
+    20,
+    18
+  ],
+  "co_night_min_hour": 5,
+  "co_hour_max_mean": 3.71,
+  "co_hour_min_mean": 0.7,
+  "co_weekday_mean": 2.33,
+  "co_weekend_mean": 1.66,
+  "corr_C6H6_S2": 0.982,
+  "corr_CO_S1": 0.879,
+  "corr_CO_S2": 0.916,
+  "corr_CO_S3": -0.703,
+  "corr_T_RH": -0.579,
+  "co_month_max": 10,
+  "co_month_min": 8,
+  "co_month_max_val": 2.72,
+  "co_month_min_val": 1.25,
+  "pca_evr": [
+    0.5314,
+    0.2429,
+    0.1482,
+    0.0434,
+    0.0133,
+    0.0115,
+    0.0049,
+    0.0044
+  ],
+  "pca_cum2": 0.7743,
+  "pca_cum3": 0.9225,
+  "pca_n90": 3,
+  "similarity": [
+    {
+      "Measure": "euclidean",
+      "Same season %": 82.9,
+      "Mean hour gap (h)": 3.7,
+      "Jaccard vs Euclidean": 1.0
+    },
+    {
+      "Measure": "manhattan",
+      "Same season %": 83.0,
+      "Mean hour gap (h)": 3.67,
+      "Jaccard vs Euclidean": 0.723
+    },
+    {
+      "Measure": "cosine",
+      "Same season %": 83.2,
+      "Mean hour gap (h)": 3.64,
+      "Jaccard vs Euclidean": 0.432
+    }
+  ],
+  "dbscan_eps": 1.04,
+  "dbscan_minpts": 16,
+  "dbscan_clusters": 1,
+  "outlier_counts": {
+    "Zscore": 213,
+    "IQR": 453,
+    "IsolationForest": 450,
+    "LOF": 450,
+    "DBSCAN": 106
+  },
+  "outlier_pct": {
+    "Zscore": 2.37,
+    "IQR": 5.04,
+    "IsolationForest": 5.01,
+    "LOF": 5.01,
+    "DBSCAN": 1.18
+  },
+  "iqr_by_feature": {
+    "PT08.S1(CO)": 118,
+    "PT08.S2(NMHC)": 65,
+    "PT08.S3(NOx)": 241,
+    "PT08.S4(NO2)": 97,
+    "PT08.S5(O3)": 93,
+    "T": 3,
+    "RH": 0,
+    "AH": 2
+  },
+  "vote_dist": {
+    "0": 8045,
+    "1": 546,
+    "2": 184,
+    "3": 133,
+    "4": 56,
+    "5": 27
+  },
+  "any_method": 946,
+  "all_five": 27,
+  "consensus_n": 216,
+  "consensus_pct": 2.4,
+  "jaccard": {
+    "Zscore": {
+      "Zscore": 1.0,
+      "IQR": 0.47,
+      "IsolationForest": 0.337,
+      "LOF": 0.09,
+      "DBSCAN": 0.276
+    },
+    "IQR": {
+      "Zscore": 0.47,
+      "IQR": 1.0,
+      "IsolationForest": 0.447,
+      "LOF": 0.107,
+      "DBSCAN": 0.172
+    },
+    "IsolationForest": {
+      "Zscore": 0.337,
+      "IQR": 0.447,
+      "IsolationForest": 1.0,
+      "LOF": 0.126,
+      "DBSCAN": 0.128
+    },
+    "LOF": {
+      "Zscore": 0.09,
+      "IQR": 0.107,
+      "IsolationForest": 0.126,
+      "LOF": 1.0,
+      "DBSCAN": 0.151
+    },
+    "DBSCAN": {
+      "Zscore": 0.276,
+      "IQR": 0.172,
+      "IsolationForest": 0.128,
+      "LOF": 0.151,
+      "DBSCAN": 1.0
+    }
+  },
+  "jaccard_max_pair": [
+    "Zscore",
+    "IQR"
+  ],
+  "jaccard_max": 0.47,
+  "jaccard_min_pair": [
+    "Zscore",
+    "LOF"
+  ],
+  "jaccard_min": 0.09,
+  "raw_z_flags": 446,
+  "raw_z_flags_200": 366,
+  "raw_iqr_flags": 802,
+  "raw_iqr_flags_200": 366,
+  "raw_mean_S1_with200": 1049.0,
+  "raw_mean_S1_clean": 1099.8,
+  "spike_consensus": 1,
+  "spike_consensus_ref_confirmed": 1,
+  "outlier_types": {
+    "Real pollution event": 102,
+    "Clean-air episode": 62,
+    "Unusual combination": 52
+  },
+  "co90": 4.1,
+  "event_ref_confirmed": 89,
+  "event_rush_pct": 89.2,
+  "event_coldseason_pct": 63.7,
+  "event_weekday_pct": 91.2,
+  "event_co_mean": 7.06,
+  "all_co_mean": 2.13,
+  "event_top_dates": [
+    "2004-03-15",
+    "2005-02-12",
+    "2004-11-23",
+    "2004-03-17",
+    "2004-11-26"
+  ],
+  "event_top_date_counts": [
+    6,
+    6,
+    5,
+    4,
+    4
+  ],
+  "cleanair_co_mean": 0.33,
+  "cleanair_nox_median": 27.0,
+  "all_nox_median": 178.0,
+  "cleanair_novdec_pct": 41.9,
+  "cleanair_top_dates": [
+    "2004-11-14",
+    "2004-12-10",
+    "2004-06-14",
+    "2004-11-15"
+  ],
+  "cleanair_top_date_counts": [
+    11,
+    5,
+    4,
+    4
+  ],
+  "cleanair_weekend_pct": 22.6,
+  "cleanair_night_pct": 74.2,
+  "unusual_season": {
+    "Winter": 25,
+    "Autumn": 12,
+    "Spring": 8,
+    "Summer": 7
+  },
+  "unusual_s3_disagree": 28,
+  "unusual_s3_hi": 33,
+  "unusual_S4_extreme_pct": 9.6,
+  "unusual_weather_extreme_pct": 9.6,
+  "spike_examples": [
+    "18 May 2004 08:00 (CO(GT) = 6.5)"
+  ],
+  "spike_total_all_hours": 1,
+  "type_profile": {
+    "Normal": {
+      "CO(GT)": 2.1,
+      "NOx(GT)": 236.9,
+      "PT08.S1(CO)": 1094.9,
+      "PT08.S2(NMHC)": 933.7,
+      "PT08.S3(NOx)": 829.7,
+      "PT08.S4(NO2)": 1450.7,
+      "PT08.S5(O3)": 1014.4,
+      "T": 18.4,
+      "RH": 49.1,
+      "AH": 1.0,
+      "Hour": 11.5,
+      "Hours": 8775,
+      "% rush hour": 32.8,
+      "% autumn/winter": 45.2
+    },
+    "Real pollution event": {
+      "CO(GT)": 7.1,
+      "NOx(GT)": 744.6,
+      "PT08.S1(CO)": 1742.3,
+      "PT08.S2(NMHC)": 1676.1,
+      "PT08.S3(NOx)": 462.3,
+      "PT08.S4(NO2)": 2280.6,
+      "PT08.S5(O3)": 2088.2,
+      "T": 18.0,
+      "RH": 53.8,
+      "AH": 1.1,
+      "Hour": 16.4,
+      "Hours": 102,
+      "% rush hour": 89.2,
+      "% autumn/winter": 63.7
+    },
+    "Clean-air episode": {
+      "CO(GT)": 0.3,
+      "NOx(GT)": 35.0,
+      "PT08.S1(CO)": 735.6,
+      "PT08.S2(NMHC)": 453.6,
+      "PT08.S3(NOx)": 1821.0,
+      "PT08.S4(NO2)": 905.9,
+      "PT08.S5(O3)": 320.2,
+      "T": 10.1,
+      "RH": 46.2,
+      "AH": 0.6,
+      "Hour": 5.6,
+      "Hours": 62,
+      "% rush hour": 16.1,
+      "% autumn/winter": 59.7
+    },
+    "Unusual combination": {
+      "CO(GT)": 2.2,
+      "NOx(GT)": 284.7,
+      "PT08.S1(CO)": 1105.8,
+      "PT08.S2(NMHC)": 990.6,
+      "PT08.S3(NOx)": 1364.8,
+      "PT08.S4(NO2)": 1435.1,
+      "PT08.S5(O3)": 1202.6,
+      "T": 15.6,
+      "RH": 58.8,
+      "AH": 1.0,
+      "Hour": 8.8,
+      "Hours": 52,
+      "% rush hour": 32.7,
+      "% autumn/winter": 71.2
+    }
+  },
+  "example_real": "26 Oct 2004 18:00",
+  "example_cleanair": "01 Mar 2005 04:00",
+  "example_unusual": "22 Nov 2004 10:00",
+  "outlier_importance": {
+    "PT08.S3(NOx)": 0.602,
+    "PT08.S5(O3)": 0.311,
+    "PT08.S2(NMHC)": 0.039,
+    "PT08.S4(NO2)": 0.02,
+    "PT08.S1(CO)": 0.011,
+    "T": 0.009,
+    "AH": 0.007,
+    "RH": 0.0
+  },
+  "outlier_mean_z": {
+    "Normal": {
+      "PT08.S1(CO)": -0.02,
+      "PT08.S2(NMHC)": -0.02,
+      "PT08.S3(NOx)": -0.02,
+      "PT08.S4(NO2)": -0.02,
+      "PT08.S5(O3)": -0.02,
+      "T": 0.01,
+      "RH": -0.01,
+      "AH": 0.01
+    },
+    "Consensus outlier": {
+      "PT08.S1(CO)": 0.92,
+      "PT08.S2(NMHC)": 0.83,
+      "PT08.S3(NOx)": 0.91,
+      "PT08.S4(NO2)": 0.65,
+      "PT08.S5(O3)": 0.86,
+      "T": -0.36,
+      "RH": 0.21,
+      "AH": -0.21
+    }
+  },
+  "ktab": [
+    {
+      "k": 2,
+      "inertia": 47204.0,
+      "silhouette_all": 0.293,
+      "silhouette_no_outliers": 0.287
+    },
+    {
+      "k": 3,
+      "inertia": 36957.0,
+      "silhouette_all": 0.26,
+      "silhouette_no_outliers": 0.26
+    },
+    {
+      "k": 4,
+      "inertia": 31723.0,
+      "silhouette_all": 0.243,
+      "silhouette_no_outliers": 0.234
+    },
+    {
+      "k": 5,
+      "inertia": 27888.0,
+      "silhouette_all": 0.235,
+      "silhouette_no_outliers": 0.236
+    },
+    {
+      "k": 6,
+      "inertia": 25631.0,
+      "silhouette_all": 0.227,
+      "silhouette_no_outliers": 0.228
+    },
+    {
+      "k": 7,
+      "inertia": 23590.0,
+      "silhouette_all": 0.217,
+      "silhouette_no_outliers": 0.223
+    },
+    {
+      "k": 8,
+      "inertia": 21751.0,
+      "silhouette_all": 0.219,
+      "silhouette_no_outliers": 0.218
+    }
+  ],
+  "K": 3,
+  "cluster_profile": {
+    "A": {
+      "Hours": 3460,
+      "CO_GT": 1.3,
+      "NOx_GT": 175.8,
+      "S1_CO": 958.1,
+      "T": 11.5,
+      "RH": 54.3,
+      "AH": 0.8,
+      "MeanHour": 9.1,
+      "% rush": 25.5,
+      "% night": 42.9,
+      "% summer": 4.0,
+      "% winter": 39.6,
+      "% consensus outliers": 2.7
+    },
+    "B": {
+      "Hours": 3149,
+      "CO_GT": 1.7,
+      "NOx_GT": 133.4,
+      "S1_CO": 1041.1,
+      "T": 26.5,
+      "RH": 40.0,
+      "AH": 1.3,
+      "MeanHour": 12.4,
+      "% rush": 26.0,
+      "% night": 20.9,
+      "% summer": 55.9,
+      "% winter": 0.5,
+      "% consensus outliers": 0.0
+    },
+    "C": {
+      "Hours": 2382,
+      "CO_GT": 3.8,
+      "NOx_GT": 459.6,
+      "S1_CO": 1383.3,
+      "T": 17.5,
+      "RH": 54.1,
+      "AH": 1.1,
+      "MeanHour": 13.8,
+      "% rush": 54.2,
+      "% night": 4.6,
+      "% summer": 9.3,
+      "% winter": 23.4,
+      "% consensus outliers": 5.1
+    }
+  },
+  "km_effect": {
+    "sil_all": 0.264,
+    "sil_clean": 0.264,
+    "dbi_all": 1.291,
+    "dbi_clean": 1.28,
+    "ari": 0.904,
+    "max_centroid_shift_sd": [
+      0.094,
+      0.058,
+      0.142
+    ],
+    "sizes_all": [
+      3460,
+      3149,
+      2382
+    ],
+    "sizes_clean": [
+      3346,
+      2956,
+      2473
+    ]
+  },
+  "clust_cmp": {
+    "sil_hc": 0.199,
+    "sil_km_sample": 0.26,
+    "ari_hc_km": 0.502,
+    "db_clusters": 1,
+    "db_noise": 106,
+    "sil_db": null
+  },
+  "co_tertiles": [
+    1.3,
+    2.4
+  ],
+  "cls_rows": 7344,
+  "cls_dist": {
+    "Low": 2551,
+    "High": 2409,
+    "Medium": 2384
+  },
+  "chrono_cut": "2004-12-19",
+  "cls_results": [
+    {
+      "Split": "Random 70/30",
+      "Model": "Decision Tree",
+      "Accuracy": 0.85,
+      "Precision (macro)": 0.848,
+      "Recall (macro)": 0.849,
+      "F1 (macro)": 0.848
+    },
+    {
+      "Split": "Random 70/30",
+      "Model": "Naive Bayes",
+      "Accuracy": 0.813,
+      "Precision (macro)": 0.82,
+      "Recall (macro)": 0.813,
+      "F1 (macro)": 0.815
+    },
+    {
+      "Split": "Chronological 70/30",
+      "Model": "Decision Tree",
+      "Accuracy": 0.736,
+      "Precision (macro)": 0.738,
+      "Recall (macro)": 0.732,
+      "F1 (macro)": 0.734
+    },
+    {
+      "Split": "Chronological 70/30",
+      "Model": "Naive Bayes",
+      "Accuracy": 0.764,
+      "Precision (macro)": 0.764,
+      "Recall (macro)": 0.758,
+      "F1 (macro)": 0.759
+    }
+  ],
+  "cm_Decision": [
+    [
+      674,
+      87,
+      5
+    ],
+    [
+      89,
+      545,
+      81
+    ],
+    [
+      6,
+      63,
+      654
+    ]
+  ],
+  "cm_Naive": [
+    [
+      620,
+      141,
+      5
+    ],
+    [
+      92,
+      561,
+      62
+    ],
+    [
+      6,
+      106,
+      611
+    ]
+  ],
+  "dt_per_class_f1": {
+    "Low": 0.878,
+    "Medium": 0.773,
+    "High": 0.894
+  },
+  "cls_importance": {
+    "PT08.S2(NMHC)": 0.85,
+    "T": 0.095,
+    "PT08.S1(CO)": 0.015,
+    "AH": 0.013,
+    "RH": 0.008,
+    "PT08.S3(NOx)": 0.006,
+    "PT08.S5(O3)": 0.006,
+    "Hour": 0.004,
+    "PT08.S4(NO2)": 0.003,
+    "Weekend": 0.0
+  },
+  "tree_rules_depth2": "|--- PT08.S2(NMHC) <= 1060\n|   |--- PT08.S2(NMHC) <= 792\n|   |   |--- class: Low\n|   |--- PT08.S2(NMHC) >  792\n|   |   |--- class: Medium\n|--- PT08.S2(NMHC) >  1060\n|   |--- PT08.S2(NMHC) <= 1126\n|   |   |--- class: High\n|   |--- PT08.S2(NMHC) >  1126\n|   |   |--- class: High\n",
+  "tree_depth2_acc": 0.799,
+  "drift_S3_first": 969.0,
+  "drift_S3_last": 702.0,
+  "drift_S3_min": 639.0,
+  "drift_S3_min_month": "2005-03",
+  "drift_S1_range": [
+    1042.0,
+    1195.0
+  ],
+  "drift_S3_pct": -34.1,
+  "nox_median_mar_aug": 112.5,
+  "nox_median_sep_mar": 274.0,
+  "cls_outlier_effect": [
+    {
+      "Training data": "All training hours",
+      "Model": "Decision Tree",
+      "Train hours": 5140,
+      "Test F1 (all hours)": 0.848,
+      "Test accuracy (all)": 0.85,
+      "Accuracy on outlier hours": 1.0
+    },
+    {
+      "Training data": "All training hours",
+      "Model": "Naive Bayes",
+      "Train hours": 5140,
+      "Test F1 (all hours)": 0.815,
+      "Test accuracy (all)": 0.813,
+      "Accuracy on outlier hours": 0.961
+    },
+    {
+      "Training data": "Consensus outliers removed",
+      "Model": "Decision Tree",
+      "Train hours": 5009,
+      "Test F1 (all hours)": 0.845,
+      "Test accuracy (all)": 0.845,
+      "Accuracy on outlier hours": 0.98
+    },
+    {
+      "Training data": "Consensus outliers removed",
+      "Model": "Naive Bayes",
+      "Train hours": 5009,
+      "Test F1 (all hours)": 0.814,
+      "Test accuracy (all)": 0.813,
+      "Accuracy on outlier hours": 0.961
+    },
+    {
+      "Training data": "Only real pollution events removed",
+      "Model": "Decision Tree",
+      "Train hours": 5080,
+      "Test F1 (all hours)": 0.843,
+      "Test accuracy (all)": 0.843,
+      "Accuracy on outlier hours": 0.961
+    },
+    {
+      "Training data": "Only real pollution events removed",
+      "Model": "Naive Bayes",
+      "Train hours": 5080,
+      "Test F1 (all hours)": 0.813,
+      "Test accuracy (all)": 0.812,
+      "Accuracy on outlier hours": 0.961
+    }
+  ],
+  "test_outlier_hours": 51,
+  "test_outlier_high_pct": 60.8,
+  "n_transactions": 6944,
+  "n_itemsets": 874,
+  "n_rules": 777,
+  "rules_CO": [
+    {
+      "antecedents": "Day=Weekday & NOx=High & Time=EveningRush",
+      "consequents": "CO=High",
+      "support": 0.062,
+      "confidence": 0.896,
+      "lift": 2.798
+    },
+    {
+      "antecedents": "Day=Weekday & NOx=High & Outlier=No & Time=EveningRush",
+      "consequents": "CO=High",
+      "support": 0.054,
+      "confidence": 0.882,
+      "lift": 2.754
+    },
+    {
+      "antecedents": "NOx=High & Time=EveningRush",
+      "consequents": "CO=High",
+      "support": 0.075,
+      "confidence": 0.841,
+      "lift": 2.628
+    },
+    {
+      "antecedents": "NOx=High & Temp=High",
+      "consequents": "CO=High",
+      "support": 0.053,
+      "confidence": 0.824,
+      "lift": 2.575
+    },
+    {
+      "antecedents": "NOx=High & Outlier=No & Time=EveningRush",
+      "consequents": "CO=High",
+      "support": 0.066,
+      "confidence": 0.823,
+      "lift": 2.571
+    },
+    {
+      "antecedents": "Day=Weekday & NOx=Low & Time=Night",
+      "consequents": "CO=Low",
+      "support": 0.087,
+      "confidence": 0.915,
+      "lift": 2.511
+    },
+    {
+      "antecedents": "NOx=Low & Temp=Low",
+      "consequents": "CO=Low",
+      "support": 0.067,
+      "confidence": 0.915,
+      "lift": 2.511
+    },
+    {
+      "antecedents": "Day=Weekday & NOx=Low & Outlier=No & Time=Night",
+      "consequents": "CO=Low",
+      "support": 0.083,
+      "confidence": 0.912,
+      "lift": 2.501
+    }
+  ],
+  "rules_outlier": [
+    {
+      "antecedents": "CO=High & Day=Weekday & NOx=High & Time=EveningRush",
+      "support": 0.008,
+      "confidence": 0.135,
+      "lift": 5.477
+    },
+    {
+      "antecedents": "CO=High & NOx=High & Time=EveningRush",
+      "support": 0.009,
+      "confidence": 0.123,
+      "lift": 4.998
+    },
+    {
+      "antecedents": "Day=Weekday & NOx=High & Time=EveningRush",
+      "support": 0.008,
+      "confidence": 0.121,
+      "lift": 4.907
+    },
+    {
+      "antecedents": "NOx=High & Time=EveningRush",
+      "support": 0.009,
+      "confidence": 0.104,
+      "lift": 4.205
+    },
+    {
+      "antecedents": "CO=High & Day=Weekday & Time=EveningRush",
+      "support": 0.009,
+      "confidence": 0.092,
+      "lift": 3.748
+    },
+    {
+      "antecedents": "CO=High & Time=EveningRush",
+      "support": 0.01,
+      "confidence": 0.086,
+      "lift": 3.479
+    },
+    {
+      "antecedents": "CO=High & Day=Weekday & NOx=High & RH=Med",
+      "support": 0.005,
+      "confidence": 0.083,
+      "lift": 3.377
+    },
+    {
+      "antecedents": "CO=High & Day=Weekday & NOx=High & Season=Autumn",
+      "support": 0.006,
+      "confidence": 0.08,
+      "lift": 3.23
+    }
+  ],
+  "outlier_base_rate_ar": 0.0246
+}

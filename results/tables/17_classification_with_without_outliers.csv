@@ -1,0 +1,7 @@
+Training data,Model,Train hours,Test F1 (all hours),Test accuracy (all),Accuracy on outlier hours
+All training hours,Decision Tree,5140,0.848,0.85,1.0
+All training hours,Naive Bayes,5140,0.815,0.813,0.961
+Consensus outliers removed,Decision Tree,5009,0.845,0.845,0.98
+Consensus outliers removed,Naive Bayes,5009,0.814,0.813,0.961
+Only real pollution events removed,Decision Tree,5080,0.843,0.843,0.961
+Only real pollution events removed,Naive Bayes,5080,0.813,0.812,0.961

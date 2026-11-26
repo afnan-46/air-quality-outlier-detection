@@ -1,0 +1,9 @@
+antecedents,support,confidence,lift
+CO=High & Day=Weekday & NOx=High & Time=EveningRush,0.008,0.135,5.477
+CO=High & NOx=High & Time=EveningRush,0.009,0.123,4.998
+Day=Weekday & NOx=High & Time=EveningRush,0.008,0.121,4.907
+NOx=High & Time=EveningRush,0.009,0.104,4.205
+CO=High & Day=Weekday & Time=EveningRush,0.009,0.092,3.748
+CO=High & Time=EveningRush,0.01,0.086,3.479
+CO=High & Day=Weekday & NOx=High & RH=Med,0.005,0.083,3.377
+CO=High & Day=Weekday & NOx=High & Season=Autumn,0.006,0.08,3.23

@@ -1,0 +1,9 @@
+antecedents,consequents,support,confidence,lift
+Day=Weekday & NOx=High & Time=EveningRush,CO=High,0.062,0.896,2.798
+Day=Weekday & NOx=High & Outlier=No & Time=EveningRush,CO=High,0.054,0.882,2.754
+NOx=High & Time=EveningRush,CO=High,0.075,0.841,2.628
+NOx=High & Temp=High,CO=High,0.053,0.824,2.575
+NOx=High & Outlier=No & Time=EveningRush,CO=High,0.066,0.823,2.571
+Day=Weekday & NOx=Low & Time=Night,CO=Low,0.087,0.915,2.511
+NOx=Low & Temp=Low,CO=Low,0.067,0.915,2.511
+Day=Weekday & NOx=Low & Outlier=No & Time=Night,CO=Low,0.083,0.912,2.501

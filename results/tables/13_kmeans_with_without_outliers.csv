@@ -1,0 +1,4 @@
+,With outliers,Consensus outliers removed
+Silhouette (higher = better),0.264,0.264
+Davies-Bouldin (lower = better),1.291,1.28
+Cluster sizes A/B/C,"[3460, 3149, 2382]","[3346, 2956, 2473]"

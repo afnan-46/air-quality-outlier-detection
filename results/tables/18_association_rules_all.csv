@@ -1,0 +1,778 @@
+antecedents,consequents,support,confidence,lift
+CO=Low & Outlier=No & Temp=High,NOx=Low & Season=Summer,0.082,0.775,5.388
+CO=Low & Temp=High,NOx=Low & Outlier=No & Season=Summer,0.082,0.772,5.377
+CO=Low & Temp=High,NOx=Low & Season=Summer,0.082,0.772,5.366
+CO=Low & Outlier=No & Season=Summer,NOx=Low & Temp=High,0.082,0.827,5.362
+CO=Low & Season=Summer,NOx=Low & Outlier=No & Temp=High,0.082,0.825,5.362
+CO=Low & Season=Summer,NOx=Low & Temp=High,0.082,0.825,5.347
+Day=Weekend & Season=Summer,NOx=Low & Outlier=No & Temp=High,0.055,0.816,5.303
+Day=Weekend & Season=Summer,NOx=Low & Temp=High,0.055,0.816,5.289
+Day=Weekend & Outlier=No & Season=Summer,NOx=Low & Temp=High,0.055,0.816,5.289
+CO=High & Season=Winter,NOx=High & Temp=Low,0.062,0.725,4.809
+CO=High & Outlier=No & Season=Winter,NOx=High & Temp=Low,0.059,0.717,4.752
+CO=High & Season=Winter,NOx=High & Outlier=No & Temp=Low,0.059,0.686,4.738
+Season=Summer & Time=Midday,Outlier=No & RH=Low & Temp=High,0.063,0.944,4.669
+CO=High & Temp=Low,NOx=High & Season=Winter,0.062,0.621,4.64
+Season=Summer & Time=Midday,RH=Low & Temp=High,0.063,0.944,4.62
+Outlier=No & Season=Summer & Time=Midday,RH=Low & Temp=High,0.063,0.944,4.62
+CO=High & Outlier=No & Temp=Low,NOx=High & Season=Winter,0.059,0.619,4.618
+Day=Weekday & NOx=Low & Temp=High,Outlier=No & Season=Summer,0.072,0.854,3.949
+Day=Weekday & NOx=Low & Temp=High,Season=Summer,0.072,0.854,3.913
+Day=Weekday & NOx=Low & Outlier=No & Temp=High,Season=Summer,0.072,0.854,3.913
+CO=Low & NOx=Low & Temp=High,Outlier=No & Season=Summer,0.082,0.832,3.846
+CO=Low & NOx=Low & Outlier=No & Temp=High,Season=Summer,0.082,0.836,3.827
+NOx=Low & Temp=High,Outlier=No & Season=Summer,0.127,0.824,3.812
+CO=Low & NOx=Low & Temp=High,Season=Summer,0.082,0.832,3.81
+NOx=Low & Outlier=No & Temp=High,Season=Summer,0.127,0.827,3.787
+NOx=Low & Temp=High,Season=Summer,0.127,0.824,3.776
+NOx=Med & Season=Summer,Day=Weekday & Outlier=No & Temp=High,0.053,0.845,3.699
+NOx=Med & Season=Summer,Day=Weekday & Temp=High,0.053,0.852,3.656
+NOx=Med & Outlier=No & Season=Summer,Day=Weekday & Temp=High,0.053,0.851,3.651
+Day=Weekend & NOx=Low & Temp=High,Outlier=No & Season=Summer,0.055,0.789,3.647
+Day=Weekend & NOx=Low & Outlier=No & Temp=High,Season=Summer,0.055,0.794,3.636
+Day=Weekend & NOx=Low & Temp=High,Season=Summer,0.055,0.789,3.614
+CO=Low & Temp=High,Outlier=No & Season=Summer,0.082,0.776,3.588
+CO=Low & Outlier=No & Temp=High,Season=Summer,0.082,0.779,3.57
+CO=Low & Temp=High,Season=Summer,0.082,0.776,3.555
+NOx=Low & RH=Low & Temp=High,Outlier=No & Season=Summer,0.07,0.765,3.535
+NOx=Low & Outlier=No & RH=Low & Temp=High,Season=Summer,0.07,0.768,3.519
+NOx=Low & RH=Low & Temp=High,Season=Summer,0.07,0.765,3.502
+NOx=Low & Outlier=No & Time=Midday,RH=Low & Temp=High,0.057,0.693,3.391
+NOx=Low & Time=Midday,Outlier=No & RH=Low & Temp=High,0.057,0.683,3.38
+NOx=Low & Time=Midday,RH=Low & Temp=High,0.057,0.689,3.37
+CO=Med & Temp=High & Time=Midday,Day=Weekday & Outlier=No & RH=Low,0.051,0.751,3.32
+CO=Med & Season=Summer,Outlier=No & RH=Low & Temp=High,0.052,0.665,3.291
+CO=Med & Season=Summer,RH=Low & Temp=High,0.052,0.665,3.256
+CO=Med & Outlier=No & Season=Summer,RH=Low & Temp=High,0.052,0.665,3.256
+CO=Med & Temp=High & Time=Midday,Day=Weekday & RH=Low,0.051,0.751,3.247
+CO=Med & Outlier=No & Temp=High & Time=Midday,Day=Weekday & RH=Low,0.051,0.751,3.247
+NOx=Low & Time=Night,CO=Low & Day=Weekday,0.087,0.681,3.199
+CO=Med & Season=Summer,Day=Weekday & Outlier=No & Temp=High,0.057,0.73,3.197
+NOx=Low & Outlier=No & Time=Night,CO=Low & Day=Weekday,0.083,0.674,3.163
+NOx=Low & Time=Night,CO=Low & Day=Weekday & Outlier=No,0.083,0.651,3.139
+NOx=Low & RH=High,Outlier=No & Time=Night,0.051,0.618,3.135
+CO=Med & Season=Summer,Day=Weekday & Temp=High,0.057,0.73,3.134
+CO=Med & Outlier=No & Season=Summer,Day=Weekday & Temp=High,0.057,0.73,3.134
+NOx=Low & RH=High,Time=Night,0.053,0.634,3.125
+Temp=Low & Time=Midday,Outlier=No & Season=Winter,0.053,0.736,3.121
+CO=High & Season=Autumn,Day=Weekday & NOx=High,0.076,0.816,3.117
+NOx=Low & Outlier=No & RH=High,Time=Night,0.051,0.63,3.107
+RH=Low & Season=Summer & Time=Midday,Outlier=No & Temp=High,0.063,1.0,3.094
+CO=Med & RH=Low & Season=Summer,Outlier=No & Temp=High,0.052,0.997,3.086
+Season=Summer & Time=Midday,Outlier=No & Temp=High,0.067,0.996,3.081
+CO=High & Outlier=No & Season=Autumn,Day=Weekday & NOx=High,0.07,0.805,3.073
+NOx=Low & RH=Low & Season=Summer,Outlier=No & Temp=High,0.07,0.992,3.069
+RH=Low & Season=Summer,Day=Weekday & Outlier=No & Temp=High,0.087,0.701,3.068
+Outlier=No & Temp=Low & Time=Midday,Season=Winter,0.053,0.745,3.061
+RH=Low & Season=Summer,Outlier=No & Temp=High,0.122,0.988,3.058
+CO=Low & Day=Weekday & NOx=Low,Time=Night,0.087,0.619,3.054
+Day=Weekday & RH=Low & Season=Summer,Outlier=No & Temp=High,0.087,0.987,3.054
+CO=Low & Day=Weekday & RH=High,Time=Night,0.053,0.619,3.053
+CO=Low & Day=Weekday & RH=High,Outlier=No & Time=Night,0.052,0.601,3.047
+RH=Low & Season=Summer & Time=Midday,Temp=High,0.063,1.0,3.046
+Outlier=No & RH=Low & Season=Summer & Time=Midday,Temp=High,0.063,1.0,3.046
+CO=Low & Day=Weekday & Outlier=No & RH=High,Time=Night,0.052,0.617,3.044
+RH=Low & Season=Summer,Day=Weekday & Temp=High,0.088,0.708,3.038
+CO=Med & RH=Low & Season=Summer,Temp=High,0.052,0.997,3.037
+CO=Med & Outlier=No & RH=Low & Season=Summer,Temp=High,0.052,0.997,3.037
+Day=Weekday & RH=Low & Season=Summer,Temp=High,0.088,0.997,3.036
+Day=Weekday & Outlier=No & RH=Low & Season=Summer,Temp=High,0.087,0.997,3.036
+CO=Low & Season=Summer & Temp=High,NOx=Low & Outlier=No,0.082,0.995,3.035
+CO=High & Season=Autumn,Day=Weekday & NOx=High & Outlier=No,0.07,0.751,3.034
+Temp=Low & Time=Midday,Season=Winter,0.054,0.738,3.033
+Season=Summer & Time=Midday,Temp=High,0.067,0.996,3.033
+Outlier=No & Season=Summer & Time=Midday,Temp=High,0.067,0.996,3.033
+RH=Low & Season=Summer,Temp=High,0.123,0.995,3.031
+Outlier=No & RH=Low & Season=Summer,Temp=High,0.122,0.995,3.031
+Outlier=No & RH=Low & Season=Summer,Day=Weekday & Temp=High,0.087,0.706,3.029
+NOx=Low & RH=Low & Season=Summer,Temp=High,0.07,0.992,3.021
+NOx=Low & Outlier=No & RH=Low & Season=Summer,Temp=High,0.07,0.992,3.021
+CO=Low & Day=Weekday & NOx=Low & Outlier=No,Time=Night,0.083,0.612,3.02
+CO=Low & Season=Summer,NOx=Low & Outlier=No,0.098,0.987,3.011
+CO=High & Day=Weekday & Season=Winter,NOx=High & Outlier=No,0.059,0.945,2.977
+CO=Low & Season=Summer & Temp=High,NOx=Low,0.082,0.995,2.971
+CO=Low & Outlier=No & Season=Summer & Temp=High,NOx=Low,0.082,0.995,2.971
+CO=Med & Season=Summer,Outlier=No & Temp=High,0.075,0.959,2.969
+CO=Med & Day=Weekday & Season=Summer,Outlier=No & Temp=High,0.057,0.959,2.967
+CO=High & Day=Weekday & Season=Autumn,NOx=High,0.076,0.987,2.962
+CO=High & Day=Weekday & Outlier=No & Season=Autumn,NOx=High,0.07,0.986,2.958
+CO=Low & Season=Summer,NOx=Low,0.098,0.99,2.956
+CO=Low & Outlier=No & Season=Summer,NOx=Low,0.098,0.99,2.956
+CO=High & Day=Weekday & Season=Winter,NOx=High,0.062,0.982,2.946
+CO=High & Day=Weekday & Outlier=No & Season=Winter,NOx=High,0.059,0.981,2.944
+Day=Weekend & Temp=High,Outlier=No & Season=Summer,0.06,0.634,2.933
+CO=High & Season=Winter,NOx=High & Outlier=No,0.079,0.931,2.933
+CO=High & Season=Autumn,NOx=High,0.091,0.975,2.927
+Day=Weekend & Outlier=No & Temp=High,Season=Summer,0.06,0.638,2.924
+CO=Med & Season=Summer,Temp=High,0.075,0.959,2.922
+CO=Med & Outlier=No & Season=Summer,Temp=High,0.075,0.959,2.922
+CO=High & Outlier=No & Season=Autumn,NOx=High,0.085,0.974,2.921
+CO=Med & Day=Weekday & Season=Summer,Temp=High,0.057,0.959,2.92
+CO=Med & Day=Weekday & Outlier=No & Season=Summer,Temp=High,0.057,0.959,2.92
+CO=High & Season=Winter,NOx=High,0.083,0.973,2.92
+CO=High & Outlier=No & Season=Winter,NOx=High,0.079,0.972,2.916
+NOx=Med & Temp=High,Day=Weekday & Outlier=No & RH=Low,0.072,0.659,2.912
+Day=Weekend & Temp=High,Season=Summer,0.06,0.634,2.906
+CO=High & Season=Winter & Temp=Low,NOx=High,0.062,0.966,2.9
+CO=High & Outlier=No & Season=Winter & Temp=Low,NOx=High,0.059,0.964,2.894
+Season=Summer & Temp=High & Time=Midday,Outlier=No & RH=Low,0.063,0.948,2.893
+Day=Weekday & NOx=Med & Season=Summer,Outlier=No & Temp=High,0.053,0.934,2.889
+CO=High & Season=Winter & Temp=Low,NOx=High & Outlier=No,0.059,0.915,2.882
+Season=Summer & Time=Midday,Outlier=No & RH=Low,0.063,0.944,2.88
+NOx=Low & RH=High,CO=Low & Day=Weekday,0.051,0.613,2.877
+NOx=Low & Temp=High & Time=Midday,Outlier=No & RH=Low,0.057,0.943,2.876
+Outlier=No & RH=Med & Temp=High,Season=Summer,0.061,0.626,2.87
+Day=Weekday & NOx=Med & Season=Summer,Temp=High,0.053,0.941,2.866
+RH=Med & Temp=High,Season=Summer,0.061,0.626,2.865
+NOx=Med & Season=Summer,Outlier=No & Temp=High,0.058,0.926,2.865
+Day=Weekday & NOx=Med & Outlier=No & Season=Summer,Temp=High,0.053,0.941,2.865
+CO=High & Season=Autumn,NOx=High & Outlier=No,0.085,0.909,2.863
+CO=High & Day=Weekday & Season=Autumn,NOx=High & Outlier=No,0.07,0.908,2.862
+NOx=Med & Temp=High,Day=Weekday & RH=Low,0.072,0.661,2.86
+NOx=Med & Outlier=No & Temp=High,Day=Weekday & RH=Low,0.072,0.661,2.86
+RH=Med & Temp=High,Outlier=No & Season=Summer,0.061,0.618,2.858
+NOx=Med & Season=Summer,Temp=High,0.058,0.933,2.841
+CO=Med & Day=Weekday & Temp=High,Outlier=No & Season=Summer,0.057,0.614,2.84
+NOx=Med & Outlier=No & Season=Summer,Temp=High,0.058,0.932,2.84
+NOx=Low & Temp=High & Time=Midday,RH=Low,0.057,0.95,2.839
+NOx=Low & Outlier=No & Temp=High & Time=Midday,RH=Low,0.057,0.95,2.838
+CO=Low & Day=Weekend & Temp=High,NOx=Low & Outlier=No,0.052,0.93,2.837
+CO=High & NOx=High & Outlier=No & Temp=Low,Season=Winter,0.059,0.69,2.834
+Season=Summer & Temp=High & Time=Midday,RH=Low,0.063,0.948,2.834
+Outlier=No & Season=Summer & Temp=High & Time=Midday,RH=Low,0.063,0.948,2.834
+CO=High & NOx=High & Temp=Low,Season=Winter,0.062,0.689,2.831
+Season=Summer & Time=Midday,RH=Low,0.063,0.944,2.822
+Outlier=No & Season=Summer & Time=Midday,RH=Low,0.063,0.944,2.822
+CO=Low & Temp=High,NOx=Low & Outlier=No,0.098,0.924,2.819
+CO=Med & Day=Weekday & Temp=High,Season=Summer,0.057,0.614,2.814
+CO=Med & Day=Weekday & Outlier=No & Temp=High,Season=Summer,0.057,0.614,2.814
+CO=High & Season=Winter,Day=Weekday & NOx=High & Outlier=No,0.059,0.695,2.807
+NOx=High & Temp=Low,Season=Winter,0.103,0.682,2.802
+CO=Low & Day=Weekend & Temp=High,NOx=Low,0.052,0.938,2.8
+CO=Med & Temp=High,Outlier=No & Season=Summer,0.075,0.606,2.8
+CO=Low & Day=Weekend & Outlier=No & Temp=High,NOx=Low,0.052,0.937,2.799
+Day=Weekday & NOx=High & Time=EveningRush,CO=High,0.062,0.896,2.798
+Day=Weekend & Season=Summer & Temp=High,NOx=Low & Outlier=No,0.055,0.917,2.797
+NOx=High & Outlier=No & Temp=Low,Season=Winter,0.099,0.68,2.794
+Season=Spring & Temp=High,Outlier=No & RH=Low,0.056,0.915,2.793
+Day=Weekend & Season=Summer,NOx=Low & Outlier=No,0.062,0.913,2.786
+CO=Low & RH=Low & Temp=High,NOx=Low & Outlier=No,0.053,0.911,2.779
+CO=Med & Temp=High,Season=Summer,0.075,0.606,2.774
+CO=Med & Outlier=No & Temp=High,Season=Summer,0.075,0.606,2.774
+Day=Weekend & Temp=Low,Outlier=No & Season=Winter,0.067,0.654,2.773
+CO=Low & Temp=High,NOx=Low,0.099,0.928,2.772
+Season=Spring & Temp=High,RH=Low,0.057,0.927,2.771
+CO=Low & Outlier=No & Temp=High,NOx=Low,0.098,0.928,2.771
+CO=High & Outlier=No & Season=Winter,Day=Weekday & NOx=High,0.059,0.725,2.771
+Outlier=No & RH=Low & Temp=High,Season=Summer,0.122,0.605,2.77
+NOx=High & Temp=Low,Outlier=No & Season=Winter,0.099,0.653,2.77
+Day=Weekend & Outlier=No & Temp=Low,Season=Winter,0.067,0.674,2.769
+Outlier=No & Season=Spring & Temp=High,RH=Low,0.056,0.926,2.769
+CO=High & NOx=High & Temp=Low,Outlier=No & Season=Winter,0.059,0.652,2.765
+Day=Weekend & NOx=Low & Season=Summer,Outlier=No & Temp=High,0.055,0.893,2.764
+RH=Low & Temp=High,Season=Summer,0.123,0.603,2.76
+CO=High & Season=Winter,Day=Weekday & NOx=High,0.062,0.722,2.757
+CO=Med & Day=Weekday & Temp=High & Time=Midday,Outlier=No & RH=Low,0.051,0.903,2.754
+Day=Weekday & NOx=High & Outlier=No & Time=EveningRush,CO=High,0.054,0.882,2.754
+Day=Weekend & Season=Summer,Outlier=No & Temp=High,0.06,0.89,2.754
+Season=Summer,Outlier=No & Temp=High,0.194,0.889,2.752
+Outlier=No & Temp=High,Season=Summer,0.194,0.601,2.752
+Day=Weekday & Season=Summer,Outlier=No & Temp=High,0.134,0.889,2.751
+Day=Weekday & Outlier=No & Season=Summer,Temp=High,0.134,0.901,2.744
+CO=Low & RH=Low & Temp=High,NOx=Low,0.053,0.918,2.743
+Day=Weekday & Season=Summer,Temp=High,0.135,0.9,2.742
+CO=Low & Outlier=No & RH=Low & Temp=High,NOx=Low,0.053,0.918,2.741
+Day=Weekend & Temp=Low,Season=Winter,0.069,0.667,2.739
+Day=Weekend & Season=Summer & Temp=High,NOx=Low,0.055,0.917,2.738
+Day=Weekend & Outlier=No & Season=Summer & Temp=High,NOx=Low,0.055,0.917,2.738
+NOx=Low & Season=Summer,Outlier=No & Temp=High,0.127,0.884,2.735
+Outlier=No & Season=Summer,Temp=High,0.194,0.897,2.733
+Season=Summer,Temp=High,0.196,0.897,2.732
+RH=Med & Time=Night,CO=Low & NOx=Low,0.053,0.669,2.73
+Day=Weekend & Season=Summer,NOx=Low,0.062,0.913,2.727
+Day=Weekend & Outlier=No & Season=Summer,NOx=Low,0.062,0.913,2.727
+RH=Med & Time=Night,CO=Low & NOx=Low & Outlier=No,0.051,0.649,2.727
+CO=Low & Season=Winter,Outlier=No & Temp=Low,0.075,0.878,2.722
+Outlier=No & RH=Med & Temp=Low,Season=Winter,0.065,0.662,2.721
+Day=Weekend & NOx=Low & Season=Summer,Temp=High,0.055,0.893,2.721
+Day=Weekend & NOx=Low & Outlier=No & Season=Summer,Temp=High,0.055,0.893,2.721
+NOx=High & RH=High & Temp=Low,Season=Winter,0.055,0.662,2.72
+Day=Weekday & NOx=Low & Season=Summer,Outlier=No & Temp=High,0.072,0.877,2.713
+CO=Low & Outlier=No & Season=Winter,Temp=Low,0.075,0.907,2.712
+CO=High & RH=High & Temp=Low,NOx=High,0.051,0.903,2.711
+Day=Weekend & Season=Summer,Temp=High,0.06,0.89,2.71
+Day=Weekend & Outlier=No & Season=Summer,Temp=High,0.06,0.89,2.71
+CO=Low & Season=Winter,Temp=Low,0.078,0.905,2.706
+CO=High & Temp=Low,NOx=High,0.09,0.902,2.706
+Outlier=No & RH=Med & Time=Night,CO=Low & NOx=Low,0.051,0.662,2.702
+CO=High & Day=Weekday & Temp=Low,NOx=High,0.069,0.9,2.701
+NOx=High & Outlier=No & RH=High & Temp=Low,Season=Winter,0.053,0.657,2.7
+CO=Med & Day=Weekday & Temp=High & Time=Midday,RH=Low,0.051,0.903,2.699
+CO=Med & Day=Weekday & Outlier=No & Temp=High & Time=Midday,RH=Low,0.051,0.903,2.699
+NOx=Low & Outlier=No & Season=Summer,Temp=High,0.127,0.886,2.697
+RH=Med & Temp=Low,Outlier=No & Season=Winter,0.065,0.636,2.696
+NOx=Low & Season=Summer,Temp=High,0.127,0.884,2.692
+CO=High & Outlier=No & Temp=Low,NOx=High,0.085,0.897,2.691
+NOx=High & RH=High & Temp=Low,Outlier=No & Season=Winter,0.053,0.634,2.689
+CO=High & Day=Weekday & Temp=Low,NOx=High & Outlier=No,0.065,0.853,2.687
+CO=High & Temp=Low,NOx=High & Outlier=No,0.085,0.853,2.686
+CO=High & Day=Weekday & Outlier=No & Temp=Low,NOx=High,0.065,0.895,2.686
+RH=Med & Temp=Low,Season=Winter,0.066,0.653,2.683
+Season=Summer,Day=Weekday & Outlier=No & Temp=High,0.134,0.612,2.68
+Day=Weekday & NOx=Low & Outlier=No & Season=Summer,Temp=High,0.072,0.88,2.68
+CO=Med & Temp=Low,Outlier=No & Season=Winter,0.056,0.63,2.673
+Day=Weekday & NOx=Low & Season=Summer,Temp=High,0.072,0.877,2.67
+NOx=Med & Season=Winter,Outlier=No & Temp=Low,0.069,0.86,2.666
+Season=Summer,Day=Weekday & Temp=High,0.135,0.62,2.661
+CO=Med & Temp=High & Time=Midday,Outlier=No & RH=Low,0.059,0.87,2.655
+Outlier=No & Season=Summer,Day=Weekday & Temp=High,0.134,0.618,2.652
+CO=High & Temp=Low,Season=Winter,0.064,0.643,2.642
+NOx=Med & Temp=Low,Outlier=No & Season=Winter,0.069,0.623,2.642
+Day=Weekday & NOx=High & Temp=Low,Season=Winter,0.071,0.643,2.641
+Day=Weekday & NOx=High & Outlier=No & Temp=Low,Season=Winter,0.068,0.642,2.639
+CO=High & Temp=Low,Day=Weekday & NOx=High & Outlier=No,0.065,0.653,2.639
+CO=Med & Temp=Low,Season=Winter,0.057,0.642,2.637
+CO=High & Outlier=No & Temp=Low,Season=Winter,0.061,0.641,2.635
+CO=High & Temp=Low,Day=Weekday & NOx=High,0.069,0.689,2.633
+CO=High & RH=Low,Day=Weekday & Temp=High,0.057,0.613,2.63
+NOx=Low & Time=Midday,Outlier=No & RH=Low,0.072,0.862,2.629
+NOx=High & Time=EveningRush,CO=High,0.075,0.841,2.628
+CO=High & Outlier=No & RH=Low,Day=Weekday & Temp=High,0.055,0.612,2.627
+CO=High & RH=High,NOx=High,0.102,0.875,2.627
+CO=High & Outlier=No & Temp=Low,Day=Weekday & NOx=High,0.065,0.687,2.624
+CO=Med & Outlier=No & Temp=Low,Season=Winter,0.056,0.638,2.62
+CO=High & RH=High,Day=Weekday & NOx=High,0.08,0.684,2.614
+NOx=Low & Time=Midday,RH=Low,0.073,0.874,2.612
+NOx=Low & Outlier=No & Time=Midday,RH=Low,0.072,0.874,2.612
+CO=High & Outlier=No & RH=High,NOx=High,0.096,0.87,2.61
+Day=Weekday & NOx=High & Temp=Low,Outlier=No & Season=Winter,0.068,0.616,2.61
+NOx=Med & Outlier=No & Season=Winter,Temp=Low,0.069,0.872,2.61
+NOx=Med & Season=Winter,Temp=Low,0.07,0.871,2.604
+NOx=High & Time=EveningRush,CO=High & Day=Weekday,0.062,0.696,2.602
+CO=Med & Temp=High & Time=Midday,RH=Low,0.059,0.87,2.601
+CO=Med & Outlier=No & Temp=High & Time=Midday,RH=Low,0.059,0.87,2.601
+CO=High & RH=High,NOx=High & Outlier=No,0.096,0.824,2.595
+NOx=Med & Temp=Low,Season=Winter,0.07,0.631,2.593
+Day=Weekend & Season=Winter,Outlier=No & Temp=Low,0.067,0.835,2.591
+CO=High & Temp=Low,Outlier=No & Season=Winter,0.061,0.61,2.585
+CO=High & RH=High,Day=Weekday & NOx=High & Outlier=No,0.075,0.64,2.585
+CO=High & Outlier=No & RH=High,Day=Weekday & NOx=High,0.075,0.676,2.581
+NOx=Med & Outlier=No & Temp=Low,Season=Winter,0.069,0.628,2.581
+CO=High & Day=Weekday & RH=High,NOx=High,0.08,0.859,2.578
+CO=Low & NOx=Low & Season=Summer,Outlier=No & Temp=High,0.082,0.833,2.578
+NOx=High & Temp=High,CO=High,0.053,0.824,2.575
+NOx=High & Outlier=No & Time=EveningRush,CO=High,0.066,0.823,2.571
+CO=Low & Season=Summer,Outlier=No & Temp=High,0.082,0.829,2.565
+CO=High & Day=Weekday & Outlier=No & RH=High,NOx=High,0.075,0.852,2.557
+Day=Weekend & Outlier=No & Season=Winter,Temp=Low,0.067,0.854,2.554
+CO=Low & RH=Med & Time=Night,NOx=Low,0.053,0.854,2.55
+Day=Weekend & Season=Winter,Temp=Low,0.069,0.852,2.548
+CO=Low & NOx=Low & Outlier=No & Season=Summer,Temp=High,0.082,0.836,2.545
+Day=Weekday & NOx=High & Time=EveningRush,CO=High & Outlier=No,0.054,0.775,2.542
+CO=Low & Outlier=No & RH=Med & Time=Night,NOx=Low,0.051,0.85,2.539
+CO=Low & NOx=Low & Season=Summer,Temp=High,0.082,0.833,2.537
+Day=Weekday & Temp=High & Time=Midday,Outlier=No & RH=Low,0.083,0.831,2.535
+CO=Low & Outlier=No & Season=Summer,Temp=High,0.082,0.831,2.532
+CO=High & Day=Weekday & RH=High,NOx=High & Outlier=No,0.075,0.803,2.531
+CO=Low & RH=Med & Time=Night,NOx=Low & Outlier=No,0.051,0.828,2.527
+CO=Low & Season=Summer,Temp=High,0.082,0.829,2.525
+Day=Weekday & Time=Night,CO=Low & NOx=Low,0.087,0.616,2.514
+RH=Med & Season=Winter,Outlier=No & Temp=Low,0.065,0.81,2.514
+Day=Weekday & NOx=Low & Time=Night,CO=Low,0.087,0.915,2.511
+NOx=High & Outlier=No & Time=EveningRush,CO=High & Day=Weekday,0.054,0.671,2.511
+NOx=Low & Temp=Low,CO=Low,0.067,0.915,2.511
+Day=Weekday & NOx=Low & Outlier=No & Time=Night,CO=Low,0.083,0.912,2.501
+Temp=High & Time=Midday,Outlier=No & RH=Low,0.117,0.819,2.5
+NOx=Low & Outlier=No & Temp=Low,CO=Low,0.062,0.909,2.494
+RH=Med & Season=Winter,Temp=Low,0.066,0.832,2.49
+Day=Weekday & Temp=High & Time=Midday,RH=Low,0.083,0.832,2.488
+Day=Weekday & Outlier=No & Time=Night,CO=Low & NOx=Low,0.083,0.61,2.488
+Day=Weekday & Outlier=No & Temp=High & Time=Midday,RH=Low,0.083,0.832,2.487
+Outlier=No & RH=Med & Season=Winter,Temp=Low,0.065,0.828,2.478
+CO=High & Time=Midday,Day=Weekday & NOx=High & Outlier=No,0.061,0.612,2.471
+Temp=High & Time=Midday,RH=Low,0.118,0.823,2.461
+Outlier=No & Temp=High & Time=Midday,RH=Low,0.117,0.823,2.459
+Day=Weekday & NOx=High & Season=Autumn,CO=High,0.076,0.787,2.458
+Day=Weekday & NOx=Low & Time=Night,CO=Low & Outlier=No,0.083,0.874,2.454
+NOx=Low & Time=Night,CO=Low,0.114,0.894,2.453
+Season=Winter,Outlier=No & Temp=Low,0.192,0.79,2.45
+Season=Winter,Temp=Low,0.199,0.817,2.445
+NOx=Low & Outlier=No & Time=Night,CO=Low,0.11,0.89,2.443
+Outlier=No & Season=Winter,Temp=Low,0.192,0.815,2.438
+Day=Weekday & NOx=High & RH=Med,CO=High,0.066,0.78,2.436
+RH=High & Season=Winter,Temp=Low,0.092,0.814,2.435
+RH=High & Season=Winter,Outlier=No & Temp=Low,0.088,0.782,2.425
+NOx=Low & RH=Med & Time=Night,CO=Low,0.053,0.882,2.421
+NOx=Low & RH=Low & Time=Midday,Outlier=No & Temp=High,0.057,0.782,2.42
+NOx=High & Time=EveningRush,CO=High & Outlier=No,0.066,0.738,2.42
+Outlier=No & RH=High & Season=Winter,Temp=Low,0.088,0.809,2.42
+Day=Weekday & NOx=High & Temp=Med,CO=High,0.072,0.773,2.416
+NOx=Low & Outlier=No & RH=Low & Time=Midday,Temp=High,0.057,0.793,2.416
+NOx=Low & Time=Night,CO=Low & Outlier=No,0.11,0.86,2.415
+CO=Med & Day=Weekday & RH=Low & Temp=High,Outlier=No & Time=Midday,0.051,0.743,2.415
+Day=Weekday & NOx=High & Outlier=No & Season=Autumn,CO=High,0.07,0.773,2.414
+CO=Med & Season=Winter,Outlier=No & Temp=Low,0.056,0.778,2.413
+NOx=Low & Outlier=No & RH=Med & Time=Night,CO=Low,0.051,0.879,2.412
+NOx=Low & RH=Med & Time=Night,CO=Low & Outlier=No,0.051,0.856,2.403
+NOx=Low & RH=Low & Time=Midday,Temp=High,0.057,0.788,2.4
+Day=Weekday & NOx=Med & Temp=High,Outlier=No & RH=Low,0.072,0.786,2.399
+Day=Weekday & Season=Winter,Temp=Low,0.13,0.8,2.394
+CO=Med & Day=Weekday & RH=Low & Temp=High,Time=Midday,0.051,0.743,2.394
+CO=Med & Day=Weekday & Outlier=No & RH=Low & Temp=High,Time=Midday,0.051,0.743,2.394
+Day=Weekday & NOx=High & Outlier=No & RH=Med,CO=High,0.06,0.765,2.388
+NOx=Low & RH=High,CO=Low & Outlier=No,0.07,0.849,2.383
+NOx=Low & RH=High,CO=Low,0.072,0.868,2.382
+NOx=High & RH=High & Season=Winter,Temp=Low,0.055,0.796,2.381
+CO=High & Time=Midday,Day=Weekday & NOx=High,0.062,0.623,2.38
+Day=Weekday & Outlier=No & Season=Winter,Temp=Low,0.125,0.796,2.38
+Day=Weekday & Season=Winter,Outlier=No & Temp=Low,0.125,0.767,2.38
+RH=Med & Season=Summer,Outlier=No & Temp=High,0.061,0.768,2.377
+Day=Weekday & NOx=High & Outlier=No & Temp=Med,CO=High,0.067,0.761,2.377
+Day=Weekday & NOx=High & Season=Autumn,CO=High & Outlier=No,0.07,0.724,2.376
+NOx=Low & Temp=Low,CO=Low & Outlier=No,0.062,0.846,2.375
+NOx=Low & Outlier=No & RH=High,CO=Low,0.07,0.865,2.375
+Day=Weekday & NOx=Low & RH=High,CO=Low,0.051,0.865,2.374
+Day=Weekday & Time=EveningRush,CO=High,0.095,0.76,2.373
+NOx=High & Time=EveningRush,CO=High & Day=Weekday & Outlier=No,0.054,0.602,2.372
+Outlier=No & RH=Med & Season=Summer,Temp=High,0.061,0.778,2.37
+CO=Med & Season=Winter,Temp=Low,0.057,0.792,2.37
+RH=Med & Season=Summer,Temp=High,0.061,0.777,2.368
+NOx=High & Season=Autumn,CO=High & Day=Weekday,0.076,0.633,2.367
+CO=Med & Outlier=No & Season=Winter,Temp=Low,0.056,0.791,2.365
+NOx=High & Outlier=No & RH=High & Season=Winter,Temp=Low,0.053,0.79,2.365
+NOx=High & RH=High & Season=Winter,Outlier=No & Temp=Low,0.053,0.762,2.365
+CO=High & Outlier=No & Time=Midday,Day=Weekday & NOx=High,0.061,0.619,2.363
+NOx=High & Season=Autumn,CO=High,0.091,0.757,2.363
+CO=Low & Day=Weekday & Time=Night,NOx=Low,0.087,0.791,2.362
+Day=Weekday & NOx=Med & Outlier=No & Temp=High,RH=Low,0.072,0.79,2.361
+Day=Weekday & NOx=Med & Temp=High,RH=Low,0.072,0.789,2.359
+Day=Weekday & NOx=High & Temp=Med,CO=High & Outlier=No,0.067,0.716,2.35
+CO=Low & Day=Weekday & Outlier=No & Time=Night,NOx=Low,0.083,0.785,2.346
+Day=Weekday & NOx=High & RH=Med,CO=High & Outlier=No,0.06,0.715,2.345
+RH=Med & Season=Summer,NOx=Low & Outlier=No,0.061,0.768,2.344
+CO=Low & Time=Night,NOx=Low,0.114,0.783,2.339
+Outlier=No & RH=Med & Season=Summer,NOx=Low,0.061,0.778,2.324
+CO=Low & Outlier=No & Time=Night,NOx=Low,0.11,0.778,2.324
+NOx=High & Outlier=No & Season=Autumn,CO=High,0.085,0.743,2.322
+CO=High & Time=Midday,NOx=High & Outlier=No,0.073,0.736,2.32
+Outlier=No & Temp=High & Time=EveningRush,RH=Low,0.054,0.775,2.318
+Day=Weekday & Outlier=No & Time=EveningRush,CO=High,0.086,0.742,2.317
+NOx=Med & Temp=High,Outlier=No & RH=Low,0.083,0.759,2.315
+Day=Weekday & RH=High & Season=Winter,Temp=Low,0.058,0.773,2.314
+NOx=High & Season=Autumn,CO=High & Outlier=No,0.085,0.705,2.313
+NOx=High & RH=Med,CO=High & Day=Weekday,0.066,0.617,2.306
+NOx=High & RH=Med,CO=High,0.079,0.738,2.306
+RH=Med & Season=Summer,NOx=Low,0.061,0.772,2.305
+CO=Low & Day=Weekday & Time=Night,NOx=Low & Outlier=No,0.083,0.756,2.305
+CO=Low & Time=Night,NOx=Low & Outlier=No,0.11,0.753,2.299
+NOx=High & Temp=Med,CO=High & Day=Weekday,0.072,0.614,2.298
+NOx=High & Outlier=No & Season=Autumn,CO=High & Day=Weekday,0.07,0.614,2.298
+NOx=High & Season=Winter,Temp=Low,0.103,0.768,2.297
+CO=Med & Day=Weekday & RH=Low,Outlier=No & Time=Midday,0.071,0.707,2.296
+Day=Weekday & NOx=High & RH=High,CO=High,0.08,0.734,2.293
+CO=High & Day=Weekday & Time=Midday,NOx=High & Outlier=No,0.061,0.728,2.292
+Day=Weekday & Outlier=No & RH=High & Season=Winter,Temp=Low,0.056,0.766,2.291
+CO=Low & Time=Midday,RH=Low,0.062,0.764,2.284
+CO=Low & Time=Midday,Outlier=No & RH=Low,0.061,0.748,2.283
+CO=Med & Day=Weekday & Outlier=No & RH=Low,Time=Midday,0.071,0.709,2.282
+NOx=High & Outlier=No & Season=Winter,Temp=Low,0.099,0.763,2.281
+NOx=High & Season=Winter,Outlier=No & Temp=Low,0.099,0.735,2.281
+Day=Weekday & RH=High & Season=Winter,Outlier=No & Temp=Low,0.056,0.735,2.28
+CO=Med & Day=Weekday & RH=Low,Time=Midday,0.072,0.708,2.28
+NOx=Med & Outlier=No & Temp=High,RH=Low,0.083,0.762,2.278
+CO=Low & Outlier=No & Time=Midday,RH=Low,0.061,0.762,2.277
+NOx=Med & Temp=High,RH=Low,0.083,0.762,2.276
+Day=Weekday & NOx=High & Outlier=No & RH=High,CO=High,0.075,0.726,2.267
+RH=Med & Time=Night,NOx=Low,0.06,0.758,2.264
+Temp=High & Time=EveningRush,RH=Low,0.055,0.757,2.264
+Day=Weekday & Time=EveningRush,CO=High & Outlier=No,0.086,0.69,2.262
+NOx=Low & Outlier=No & RH=Low,Temp=High,0.091,0.741,2.257
+NOx=High & Outlier=No & RH=Med,CO=High,0.073,0.722,2.256
+CO=Med & Day=Weekday & Temp=High,Outlier=No & RH=Low,0.068,0.739,2.254
+RH=Med & Time=Night,NOx=Low & Outlier=No,0.058,0.738,2.252
+Day=Weekday & NOx=High & RH=High,CO=High & Outlier=No,0.075,0.687,2.252
+Outlier=No & RH=Med & Time=Night,NOx=Low,0.058,0.753,2.25
+Day=Weekday & NOx=High,CO=High,0.189,0.72,2.249
+Day=Weekday & NOx=Med & RH=Low,Outlier=No & Temp=High,0.072,0.727,2.249
+CO=High & Season=Winter,Temp=Low,0.064,0.75,2.245
+NOx=High & Outlier=No & RH=Med,CO=High & Day=Weekday,0.06,0.6,2.245
+Temp=High & Time=EveningRush,Outlier=No & RH=Low,0.054,0.736,2.245
+CO=High & Time=Midday,NOx=High,0.074,0.748,2.244
+NOx=High & Temp=Med,CO=High,0.084,0.716,2.237
+CO=High & Outlier=No & Time=Midday,NOx=High,0.073,0.745,2.235
+Day=Weekend & Temp=High,NOx=Low & Outlier=No,0.07,0.733,2.235
+NOx=Low & RH=Low,Outlier=No & Temp=High,0.091,0.722,2.233
+NOx=High & RH=Med,CO=High & Outlier=No,0.073,0.68,2.231
+CO=High & NOx=High & Season=Winter,Temp=Low,0.062,0.745,2.23
+Day=Weekday & RH=Med & Season=Spring,Temp=Med,0.06,0.752,2.229
+NOx=Low & Time=Midday,Outlier=No & Temp=High,0.06,0.72,2.227
+CO=High & Day=Weekday & Time=Midday,NOx=High,0.062,0.741,2.225
+CO=High & Outlier=No & Season=Winter,Temp=Low,0.061,0.743,2.223
+NOx=Low & Outlier=No & Time=Midday,Temp=High,0.06,0.73,2.223
+Day=Weekday & NOx=Med & RH=Low,Temp=High,0.072,0.73,2.222
+Day=Weekday & NOx=High & Season=Winter,Temp=Low,0.071,0.742,2.22
+Day=Weekday & NOx=Med & Outlier=No & RH=Low,Temp=High,0.072,0.729,2.22
+CO=High & Day=Weekday & Outlier=No & Time=Midday,NOx=High,0.061,0.738,2.214
+Day=Weekday & NOx=High & Outlier=No,CO=High,0.175,0.709,2.213
+Day=Weekday & Outlier=No & RH=Med & Season=Spring,Temp=Med,0.057,0.747,2.213
+CO=Low & Day=Weekday & Temp=Med,NOx=Low,0.05,0.74,2.211
+CO=Med & RH=Low & Temp=High,Outlier=No & Time=Midday,0.059,0.681,2.211
+NOx=Low & RH=Low,Temp=High,0.091,0.725,2.208
+CO=Med & Day=Weekday & Temp=High,RH=Low,0.068,0.739,2.208
+CO=Med & Day=Weekday & Outlier=No & Temp=High,RH=Low,0.068,0.739,2.208
+NOx=Low & Time=Midday,Temp=High,0.06,0.725,2.208
+CO=High & Season=Winter,Outlier=No & Temp=Low,0.061,0.712,2.207
+CO=High & NOx=High & Outlier=No & Season=Winter,Temp=Low,0.059,0.737,2.206
+RH=Med & Season=Spring,Temp=Med,0.083,0.744,2.206
+Day=Weekday & NOx=High & Outlier=No & Season=Winter,Temp=Low,0.068,0.737,2.205
+Day=Weekday & NOx=High & Season=Winter,Outlier=No & Temp=Low,0.068,0.711,2.204
+Day=Weekend & Temp=High,NOx=Low,0.07,0.737,2.202
+Day=Weekend & Outlier=No & Temp=High,NOx=Low,0.07,0.737,2.201
+CO=Med & Day=Weekday & RH=Low & Time=Midday,Outlier=No & Temp=High,0.051,0.71,2.198
+Day=Weekday & NOx=High,CO=High & Outlier=No,0.175,0.67,2.198
+NOx=High & Outlier=No & Temp=Med,CO=High,0.079,0.703,2.196
+NOx=High & Temp=Med,CO=High & Outlier=No,0.079,0.67,2.196
+Outlier=No & RH=Med & Season=Spring,Temp=Med,0.08,0.741,2.195
+CO=Med & RH=Low & Temp=High,Time=Midday,0.059,0.681,2.192
+CO=Med & Outlier=No & RH=Low & Temp=High,Time=Midday,0.059,0.681,2.192
+CO=High & NOx=High & Season=Winter,Outlier=No & Temp=Low,0.059,0.705,2.188
+Day=Weekday & RH=Med & Season=Spring,Outlier=No & Temp=Med,0.057,0.72,2.182
+RH=Med & Season=Spring,Outlier=No & Temp=Med,0.08,0.72,2.182
+NOx=High & RH=High,CO=High,0.102,0.698,2.181
+CO=Low & NOx=Low & Outlier=No & RH=Low,Temp=High,0.053,0.716,2.181
+CO=High & Day=Weekday & RH=Med,NOx=High,0.066,0.727,2.18
+CO=Low & RH=Med,NOx=Low,0.096,0.728,2.175
+CO=Low & RH=Med,NOx=Low & Outlier=No,0.094,0.712,2.172
+CO=Med & Day=Weekday & Outlier=No & RH=Low & Time=Midday,Temp=High,0.051,0.712,2.168
+CO=Low & Day=Weekday & RH=Med,NOx=Low,0.059,0.725,2.167
+CO=Low & Day=Weekday & RH=Med,NOx=Low & Outlier=No,0.057,0.709,2.165
+CO=Med & Day=Weekday & RH=Low & Time=Midday,Temp=High,0.051,0.71,2.163
+CO=Low & Outlier=No & RH=Med,NOx=Low,0.094,0.724,2.162
+NOx=High & RH=High,CO=High & Outlier=No,0.096,0.657,2.154
+CO=Low & Day=Weekday & Outlier=No & RH=Med,NOx=Low,0.057,0.721,2.153
+CO=Med & Day=Weekday & Time=Midday,Outlier=No & RH=Low,0.071,0.706,2.153
+NOx=High & Outlier=No & RH=High,CO=High,0.096,0.689,2.151
+Season=Winter & Time=Midday,Outlier=No & Temp=Low,0.053,0.693,2.151
+RH=Med & Time=Night,CO=Low,0.062,0.784,2.15
+RH=Med & Time=Night,CO=Low & Outlier=No,0.06,0.764,2.143
+CO=Low & RH=Low,NOx=Low,0.077,0.717,2.141
+CO=High & Day=Weekday & Temp=Med,NOx=High,0.072,0.713,2.14
+CO=Med & Temp=High,Outlier=No & RH=Low,0.087,0.701,2.14
+Outlier=No & RH=Med & Time=Night,CO=Low,0.06,0.779,2.138
+Day=Weekday & Time=Night,CO=Low,0.11,0.779,2.137
+CO=Low & Season=Spring,NOx=Low,0.086,0.715,2.136
+Day=Weekend & NOx=Low,CO=Low & Outlier=No,0.102,0.761,2.135
+CO=High & RH=Med,NOx=High,0.079,0.711,2.135
+Day=Weekend & NOx=Low,CO=Low,0.104,0.778,2.134
+CO=High,NOx=High,0.228,0.711,2.133
+NOx=High,CO=High,0.228,0.683,2.133
+CO=High & Day=Weekday & Outlier=No & RH=Med,NOx=High,0.06,0.71,2.131
+Day=Weekday & Outlier=No & Time=Night,CO=Low,0.106,0.776,2.13
+CO=Low & Day=Weekday & Season=Spring,NOx=Low,0.053,0.713,2.128
+Day=Weekend & NOx=Low & Outlier=No,CO=Low,0.102,0.774,2.124
+CO=Low & Outlier=No & RH=Low,NOx=Low,0.074,0.711,2.123
+CO=Low & NOx=Low & RH=Low,Outlier=No & Temp=High,0.053,0.685,2.121
+CO=Low & Season=Spring,NOx=Low & Outlier=No,0.083,0.695,2.12
+CO=Low & Temp=Med,NOx=Low & Outlier=No,0.078,0.694,2.119
+CO=Low & Outlier=No & Season=Spring,NOx=Low,0.083,0.709,2.118
+CO=Med & Season=Summer & Temp=High,Outlier=No & RH=Low,0.052,0.694,2.116
+CO=Low & Temp=Med,NOx=Low,0.08,0.708,2.116
+CO=High & Day=Weekday,NOx=High,0.189,0.705,2.115
+CO=Med & Day=Weekday & Time=Midday,RH=Low,0.072,0.707,2.113
+CO=Med & Day=Weekday & Outlier=No & Time=Midday,RH=Low,0.071,0.707,2.112
+CO=Low & Outlier=No & Temp=Med,NOx=Low,0.078,0.706,2.109
+CO=Low & Day=Weekday & Outlier=No & Season=Spring,NOx=Low,0.051,0.705,2.106
+CO=Med & RH=Low,Outlier=No & Time=Midday,0.087,0.648,2.105
+CO=Low & NOx=Low & RH=Low,Temp=High,0.053,0.691,2.104
+Day=Weekday & Time=Night,CO=Low & Outlier=No,0.106,0.749,2.104
+CO=High & Day=Weekday & RH=Med,NOx=High & Outlier=No,0.06,0.666,2.099
+Outlier=No & Season=Winter & Time=Midday,Temp=Low,0.053,0.701,2.098
+CO=Low & Day=Weekday & Season=Spring,NOx=Low & Outlier=No,0.051,0.687,2.097
+CO=Med & Temp=High,RH=Low,0.087,0.701,2.096
+CO=Med & Outlier=No & Temp=High,RH=Low,0.087,0.701,2.096
+CO=Med & RH=Low & Time=Midday,Outlier=No & Temp=High,0.059,0.677,2.095
+CO=High & Day=Weekday & Outlier=No & Temp=Med,NOx=High,0.067,0.698,2.095
+CO=High & Outlier=No,NOx=High,0.213,0.698,2.095
+NOx=High,CO=High & Outlier=No,0.213,0.639,2.095
+NOx=High & Outlier=No,CO=High,0.213,0.671,2.095
+CO=High,NOx=High & Outlier=No,0.213,0.665,2.095
+CO=Med & Day=Weekday & RH=Low,Outlier=No & Temp=High,0.068,0.677,2.094
+CO=Low & RH=Low,NOx=Low & Outlier=No,0.074,0.686,2.094
+Season=Spring & Time=Night,CO=Low,0.05,0.763,2.092
+CO=Med & Outlier=No & RH=Low,Time=Midday,0.087,0.649,2.091
+CO=Med & RH=Low,Time=Midday,0.087,0.649,2.09
+CO=High & Outlier=No & RH=Med,NOx=High,0.073,0.695,2.086
+NOx=Low & RH=Med,CO=Low,0.096,0.759,2.083
+NOx=Low & RH=Med,CO=Low & Outlier=No,0.094,0.742,2.083
+CO=High & Day=Weekday & Temp=Med,NOx=High & Outlier=No,0.067,0.661,2.081
+Season=Winter & Time=Midday,Temp=Low,0.054,0.695,2.08
+CO=High & Temp=Med,NOx=High,0.084,0.692,2.078
+CO=High & Day=Weekday & Outlier=No,NOx=High,0.175,0.691,2.074
+CO=Med & Season=Summer & Temp=High,RH=Low,0.052,0.694,2.073
+CO=Med & Outlier=No & Season=Summer & Temp=High,RH=Low,0.052,0.694,2.073
+Day=Weekday & NOx=High & Time=Midday,CO=High & Outlier=No,0.061,0.632,2.072
+NOx=Low & Outlier=No & RH=Med,CO=Low,0.094,0.755,2.071
+CO=Med & Day=Weekday & Outlier=No & RH=Low,Temp=High,0.068,0.679,2.067
+Day=Weekday & RH=Low & Time=Midday,Outlier=No & Temp=High,0.083,0.668,2.067
+CO=High & Day=Weekday,NOx=High & Outlier=No,0.175,0.656,2.066
+CO=High & Day=Weekday & Outlier=No & RH=Low,Temp=High,0.055,0.679,2.066
+CO=Med & Outlier=No & RH=Low & Time=Midday,Temp=High,0.059,0.678,2.066
+CO=High & RH=Med,NOx=High & Outlier=No,0.073,0.655,2.065
+CO=Med & RH=Low & Time=Midday,Temp=High,0.059,0.677,2.062
+CO=High & Day=Weekday & RH=Low,Temp=High,0.057,0.677,2.062
+Outlier=No & Temp=Low & Time=MorningRush,RH=High,0.052,0.684,2.061
+CO=Med & Day=Weekday & RH=Low,Temp=High,0.068,0.677,2.061
+Day=Weekend & NOx=Low & Temp=High,CO=Low & Outlier=No,0.052,0.734,2.059
+CO=Low & Day=Weekend,NOx=Low,0.104,0.689,2.058
+Temp=Low & Time=MorningRush,Outlier=No & RH=High,0.052,0.664,2.058
+Day=Weekday & NOx=Low & RH=Med,CO=Low & Outlier=No,0.057,0.733,2.057
+Day=Weekday & NOx=Low & RH=Med,CO=Low,0.059,0.75,2.056
+CO=Low & Day=Weekend,NOx=Low & Outlier=No,0.102,0.674,2.056
+Season=Autumn & Temp=Med,RH=High,0.064,0.681,2.052
+CO=Low & Day=Weekend & Outlier=No,NOx=Low,0.102,0.686,2.048
+Season=Spring & Time=Midday,Outlier=No & RH=Low,0.069,0.67,2.045
+Day=Weekday & NOx=Low & Outlier=No & RH=Med,CO=Low,0.057,0.745,2.045
+Day=Weekday & Outlier=No & RH=Low & Time=Midday,Temp=High,0.083,0.671,2.043
+NOx=High & Time=Midday,CO=High & Outlier=No,0.073,0.623,2.042
+NOx=Low & Temp=Med,CO=Low & Outlier=No,0.078,0.727,2.04
+CO=Med & Time=Midday,Outlier=No & RH=Low,0.087,0.669,2.04
+CO=High & Temp=Med,NOx=High & Outlier=No,0.079,0.647,2.04
+Day=Weekday & RH=Low & Time=Midday,Temp=High,0.083,0.669,2.037
+CO=High & Outlier=No & Temp=Med,NOx=High,0.079,0.679,2.037
+CO=Med & Season=Summer,Outlier=No & RH=Low,0.052,0.667,2.036
+NOx=Low & Temp=Med,CO=Low,0.08,0.742,2.035
+Outlier=No & Season=Autumn & Temp=Med,RH=High,0.062,0.675,2.033
+CO=High & Day=Weekday & RH=Low,Outlier=No & Temp=High,0.055,0.656,2.031
+Season=Autumn & Temp=Med,Outlier=No & RH=High,0.062,0.655,2.031
+Day=Weekend & NOx=Low & Temp=High,CO=Low,0.052,0.74,2.03
+Day=Weekday & NOx=Med & Time=Midday,Outlier=No & RH=Low,0.055,0.665,2.029
+Temp=Low & Time=MorningRush,RH=High,0.053,0.673,2.028
+NOx=Low & RH=Low & Temp=High,Outlier=No & Time=Midday,0.057,0.624,2.028
+Temp=Med & Time=Night,CO=Low,0.052,0.739,2.027
+Day=Weekday & NOx=High & Season=Winter,CO=High & Outlier=No,0.059,0.618,2.026
+Day=Weekend & NOx=Low & Outlier=No & Temp=High,CO=Low,0.052,0.738,2.025
+NOx=Low & RH=Low & Temp=High,Time=Midday,0.057,0.629,2.025
+NOx=Low & Outlier=No & Temp=Med,CO=Low,0.078,0.738,2.024
+Temp=Med & Time=Night,CO=Low & Outlier=No,0.051,0.72,2.022
+Outlier=No & Temp=Med & Time=Night,CO=Low,0.051,0.737,2.022
+NOx=Low & Outlier=No & RH=Low & Temp=High,Time=Midday,0.057,0.627,2.019
+Season=Spring & Time=Midday,RH=Low,0.07,0.675,2.016
+Outlier=No & Season=Spring & Time=Midday,RH=Low,0.069,0.674,2.015
+Day=Weekday & NOx=High & Time=Midday,CO=High,0.062,0.644,2.011
+Day=Weekday & Time=Night,NOx=Low,0.095,0.673,2.01
+Day=Weekday & NOx=Low & Temp=Med,CO=Low,0.05,0.733,2.01
+NOx=Low,CO=Low,0.245,0.732,2.008
+CO=Low,NOx=Low,0.245,0.672,2.008
+Season=Summer,NOx=Low & Outlier=No,0.144,0.658,2.006
+CO=Low & NOx=Med,Outlier=No & Temp=Low,0.069,0.646,2.005
+Day=Weekday & NOx=High & Season=Winter,CO=High,0.062,0.642,2.004
+CO=Med & Time=Midday,RH=Low,0.087,0.67,2.002
+Day=Weekday & NOx=High & Outlier=No & Season=Winter,CO=High,0.059,0.641,2.002
+CO=Med & Outlier=No & Time=Midday,RH=Low,0.087,0.669,2.001
+Day=Weekday & NOx=High & Outlier=No & Time=Midday,CO=High,0.061,0.64,2.0
+CO=Med & RH=Low,Outlier=No & Temp=High,0.087,0.646,1.998
+Day=Weekday & Outlier=No & Time=Night,NOx=Low,0.091,0.669,1.997
+Day=Weekday & Outlier=No & RH=High & Time=Night,CO=Low,0.052,0.728,1.996
+NOx=Low,CO=Low & Outlier=No,0.238,0.711,1.996
+CO=Low & Outlier=No,NOx=Low,0.238,0.668,1.996
+CO=High & Time=EveningRush,NOx=High,0.075,0.665,1.995
+CO=Med & Season=Summer,RH=Low,0.052,0.667,1.995
+CO=Med & Outlier=No & Season=Summer,RH=Low,0.052,0.667,1.995
+NOx=Med & RH=Low,Outlier=No & Temp=High,0.083,0.644,1.994
+NOx=Low & Temp=Med,Outlier=No & Season=Spring,0.069,0.644,1.993
+Day=Weekday & RH=High & Time=Night,CO=Low,0.053,0.726,1.993
+RH=Low & Time=Midday,Outlier=No & Temp=High,0.117,0.644,1.993
+CO=Low,NOx=Low & Outlier=No,0.238,0.653,1.993
+NOx=Low & Outlier=No,CO=Low,0.238,0.726,1.993
+Day=Weekday & NOx=Med & Time=Midday,RH=Low,0.055,0.665,1.988
+Day=Weekday & NOx=Med & Outlier=No & Time=Midday,RH=Low,0.055,0.665,1.988
+NOx=Low & Outlier=No & Temp=Med,Season=Spring,0.069,0.654,1.985
+Outlier=No & Season=Summer,NOx=Low,0.144,0.664,1.982
+CO=High & NOx=Med,Outlier=No & Season=Spring,0.058,0.64,1.982
+Outlier=No & RH=Low & Time=Midday,Temp=High,0.117,0.651,1.982
+Time=EveningRush,CO=High,0.113,0.634,1.981
+Season=Summer & Temp=High,NOx=Low & Outlier=No,0.127,0.649,1.981
+Day=Weekday & RH=High & Time=Night,CO=Low & Outlier=No,0.052,0.705,1.978
+NOx=Low & Temp=Med,Season=Spring,0.07,0.651,1.976
+CO=Med & Day=Weekday & Temp=High,Outlier=No & Time=Midday,0.056,0.608,1.976
+Time=Night,CO=Low,0.146,0.72,1.976
+NOx=High & Time=Midday,CO=High,0.074,0.632,1.975
+CO=Low & Day=Weekday,NOx=Low,0.141,0.661,1.973
+NOx=Med & Outlier=No & RH=Low,Temp=High,0.083,0.647,1.971
+RH=Low & Time=Midday,Temp=High,0.118,0.647,1.971
+CO=Med & Outlier=No & RH=Low,Temp=High,0.087,0.647,1.97
+Day=Weekday & Time=Night,NOx=Low & Outlier=No,0.091,0.646,1.97
+NOx=Med & RH=Low,Temp=High,0.083,0.647,1.969
+Season=Summer,NOx=Low,0.144,0.659,1.968
+Outlier=No & Time=Night,CO=Low,0.141,0.717,1.968
+NOx=High & Outlier=No & Time=Midday,CO=High,0.073,0.629,1.966
+CO=Med & RH=Low,Temp=High,0.087,0.646,1.966
+CO=High & Outlier=No & RH=Low,Temp=High,0.058,0.644,1.962
+CO=High & RH=Low,Temp=High,0.06,0.644,1.961
+CO=Med & Day=Weekday & Temp=High,Time=Midday,0.056,0.608,1.959
+CO=Med & Day=Weekday & Outlier=No & Temp=High,Time=Midday,0.056,0.608,1.959
+CO=Low & Day=Weekday & Outlier=No,NOx=Low,0.136,0.656,1.958
+Time=Night,CO=Low & Outlier=No,0.141,0.697,1.958
+CO=High & NOx=Med & Outlier=No,Season=Spring,0.058,0.644,1.957
+Outlier=No & Season=Summer & Temp=High,NOx=Low,0.127,0.655,1.956
+Day=Weekday & Outlier=No & RH=Low,Temp=High,0.145,0.642,1.954
+Day=Weekday & Season=Summer & Temp=High,Outlier=No & RH=Low,0.087,0.64,1.954
+CO=High & Day=Weekday & Time=EveningRush,NOx=High,0.062,0.651,1.952
+Day=Weekday & RH=Low & Temp=High & Time=Midday,CO=Med & Outlier=No,0.051,0.613,1.95
+CO=Low & NOx=Med,Temp=Low,0.069,0.652,1.95
+CO=Low & NOx=Med & Outlier=No,Temp=Low,0.069,0.652,1.95
+CO=High & NOx=Med,Season=Spring,0.058,0.642,1.949
+CO=Low & Day=Weekday,NOx=Low & Outlier=No,0.136,0.638,1.947
+Day=Weekday & Outlier=No & RH=Low & Temp=High & Time=Midday,CO=Med,0.051,0.614,1.947
+Day=Weekday & RH=Low & Temp=High & Time=Midday,CO=Med,0.051,0.613,1.943
+Day=Weekday & RH=Low,Outlier=No & Temp=High,0.145,0.628,1.942
+RH=Low & Time=EveningRush,Temp=High,0.055,0.637,1.939
+Day=Weekday & Outlier=No & Season=Summer & Temp=High,RH=Low,0.087,0.649,1.939
+Season=Summer & Temp=High,NOx=Low,0.127,0.649,1.939
+NOx=High & Season=Winter,CO=High,0.083,0.62,1.938
+Day=Weekday & NOx=High & Temp=Low,CO=High,0.069,0.619,1.935
+CO=High & RH=Low,Outlier=No & Temp=High,0.058,0.625,1.935
+Day=Weekday & RH=Low,Temp=High,0.147,0.635,1.934
+Day=Weekday & Season=Summer & Temp=High,RH=Low,0.088,0.647,1.933
+CO=High & Day=Weekday & Outlier=No & Temp=High,RH=Low,0.055,0.646,1.932
+Outlier=No & RH=Low & Time=EveningRush,Temp=High,0.054,0.634,1.932
+Day=Weekday & RH=Med & Temp=Med,Season=Spring,0.06,0.635,1.929
+CO=Med & NOx=Low,Outlier=No & Temp=High,0.055,0.623,1.929
+Outlier=No & Temp=Low & Time=Night,RH=High,0.055,0.639,1.925
+Day=Weekday & NOx=Low,CO=Low,0.141,0.701,1.924
+Day=Weekday & Season=Autumn,NOx=High,0.097,0.641,1.923
+NOx=High & Outlier=No & Season=Winter,CO=High,0.079,0.615,1.922
+NOx=High & RH=High & Temp=Low,CO=High,0.051,0.615,1.922
+Outlier=No & Time=EveningRush,CO=High,0.103,0.613,1.915
+RH=Low & Time=EveningRush,Outlier=No & Temp=High,0.054,0.619,1.914
+NOx=Med & Time=Midday,Outlier=No & RH=Low,0.069,0.627,1.914
+CO=High & Outlier=No & Time=EveningRush,NOx=High,0.066,0.638,1.914
+NOx=Low & Season=Summer,CO=Low & Outlier=No,0.098,0.682,1.913
+Day=Weekday & NOx=High & Outlier=No & Temp=Low,CO=High,0.065,0.612,1.913
+NOx=Med & Temp=Med,Outlier=No & Season=Spring,0.069,0.616,1.908
+Day=Weekday & Outlier=No & RH=Med & Temp=Med,Season=Spring,0.057,0.628,1.907
+Temp=Low & Time=Night,RH=High,0.057,0.633,1.907
+Season=Summer & Temp=High,Outlier=No & RH=Low,0.122,0.624,1.905
+Day=Weekday & NOx=Low & Outlier=No,CO=Low,0.136,0.694,1.904
+Day=Weekday & NOx=Low,CO=Low & Outlier=No,0.136,0.678,1.902
+Day=Weekday & Temp=High,Outlier=No & RH=Low,0.145,0.623,1.901
+Day=Weekday & Outlier=No & Temp=High,RH=Low,0.145,0.636,1.9
+CO=Med & NOx=Low,Temp=High,0.055,0.623,1.898
+CO=Med & NOx=Low & Outlier=No,Temp=High,0.055,0.623,1.898
+Day=Weekday & Outlier=No & Season=Autumn,NOx=High,0.091,0.631,1.893
+Day=Weekday & Season=Autumn,NOx=High & Outlier=No,0.091,0.601,1.893
+Temp=Low & Time=Night,Outlier=No & RH=High,0.055,0.611,1.893
+CO=High & Day=Weekday & Temp=High,RH=Low,0.057,0.632,1.89
+RH=Med & Temp=Med,Season=Spring,0.083,0.621,1.885
+Day=Weekday & Temp=High,RH=Low,0.147,0.63,1.884
+Time=Night,NOx=Low,0.128,0.631,1.884
+NOx=Med & Time=Midday,RH=Low,0.069,0.63,1.883
+Outlier=No & Season=Summer & Temp=High,RH=Low,0.122,0.63,1.883
+NOx=High & Season=Winter & Temp=Low,CO=High,0.062,0.602,1.881
+Day=Weekday & RH=Med & Temp=Med,Outlier=No & Season=Spring,0.057,0.608,1.881
+NOx=Med & Outlier=No & Time=Midday,RH=Low,0.069,0.629,1.88
+Season=Summer & Temp=High,RH=Low,0.123,0.629,1.879
+NOx=Med & Outlier=No & Temp=Med,Season=Spring,0.069,0.619,1.879
+Outlier=No & RH=Low,Temp=High,0.202,0.617,1.879
+Temp=High,Outlier=No & RH=Low,0.202,0.616,1.879
+NOx=Low & Season=Summer,CO=Low,0.098,0.684,1.876
+NOx=Med & Temp=Med,Season=Spring,0.069,0.617,1.876
+NOx=Low & Outlier=No & Season=Summer,CO=Low,0.098,0.683,1.874
+Outlier=No & Time=Night,NOx=Low,0.124,0.627,1.872
+CO=High & Day=Weekday & Temp=High,Outlier=No & RH=Low,0.055,0.613,1.871
+Outlier=No & Temp=High,RH=Low,0.202,0.626,1.87
+RH=Low,Outlier=No & Temp=High,0.202,0.604,1.87
+Outlier=No & RH=Med & Temp=Med,Season=Spring,0.08,0.615,1.867
+CO=High & Day=Weekday & Outlier=No & Time=EveningRush,NOx=High,0.054,0.62,1.861
+Temp=High,RH=Low,0.204,0.622,1.86
+RH=Low,Temp=High,0.204,0.611,1.86
+Time=Night,NOx=Low & Outlier=No,0.124,0.609,1.859
+RH=Med & Temp=Med,Outlier=No & Season=Spring,0.08,0.6,1.858
+Day=Weekend & Time=Midday,RH=Low,0.058,0.621,1.857
+Day=Weekend & Time=Midday,Outlier=No & RH=Low,0.056,0.607,1.852
+Day=Weekend & Outlier=No & Time=Midday,RH=Low,0.056,0.617,1.844
+CO=High & Outlier=No & Temp=High,RH=Low,0.058,0.616,1.84
+Temp=Low & Time=Night,CO=Low,0.06,0.67,1.838
+RH=High & Season=Winter,NOx=High,0.069,0.612,1.837
+Outlier=No & RH=High & Season=Winter,NOx=High,0.067,0.611,1.833
+Outlier=No & RH=High & Season=Autumn,Temp=Med,0.062,0.616,1.825
+Outlier=No & Season=Spring & Temp=Low,RH=High,0.054,0.604,1.819
+Outlier=No & Temp=Low & Time=Night,CO=Low,0.057,0.663,1.818
+RH=High & Season=Autumn,Temp=Med,0.064,0.613,1.817
+NOx=Low & Season=Spring,CO=Low,0.086,0.661,1.814
+Season=Spring & Temp=Low,RH=High,0.055,0.602,1.813
+Outlier=No & RH=High & Time=Night,CO=Low,0.067,0.66,1.81
+NOx=Low & Season=Summer & Temp=High,CO=Low & Outlier=No,0.082,0.644,1.809
+RH=High & Time=Night,CO=Low,0.069,0.658,1.806
+RH=High & Time=Night,CO=Low & Outlier=No,0.067,0.643,1.805
+CO=High & Temp=High,RH=Low,0.06,0.603,1.804
+NOx=Low & Season=Spring,CO=Low & Outlier=No,0.083,0.642,1.803
+Day=Weekend & Temp=High,RH=Low,0.057,0.603,1.802
+Day=Weekend & Outlier=No & Temp=High,RH=Low,0.057,0.602,1.799
+NOx=Low & Outlier=No & Season=Spring,CO=Low,0.083,0.655,1.796
+Day=Weekend & RH=Low,NOx=Low,0.062,0.601,1.795
+Day=Weekday & NOx=Low & Season=Spring,CO=Low,0.053,0.654,1.795
+CO=High & Season=Spring,Temp=Med,0.061,0.605,1.792
+NOx=Low & Temp=High,CO=Low & Outlier=No,0.098,0.636,1.785
+Temp=Low & Time=Night,CO=Low & Outlier=No,0.057,0.633,1.777
+Day=Weekday & NOx=Low & Outlier=No & Season=Spring,CO=Low,0.051,0.646,1.772
+Day=Weekday & NOx=Low & Season=Spring,CO=Low & Outlier=No,0.051,0.631,1.771
+NOx=Low & Season=Summer & Temp=High,CO=Low,0.082,0.644,1.768
+NOx=Low & Outlier=No & Season=Summer & Temp=High,CO=Low,0.082,0.644,1.768
+NOx=Low & Temp=High,CO=Low,0.099,0.639,1.752
+NOx=Low & Outlier=No & Temp=High,CO=Low,0.098,0.638,1.749
+NOx=Med & Temp=Low,CO=Low & Outlier=No,0.069,0.622,1.746
+NOx=Med & Season=Winter,CO=Low,0.05,0.628,1.722
+NOx=Med & Temp=Low,CO=Low,0.069,0.627,1.721
+NOx=Med & Outlier=No & Temp=Low,CO=Low,0.069,0.627,1.72
+NOx=Low & RH=Low,CO=Low,0.077,0.615,1.688
+NOx=Low & Outlier=No & RH=Low,CO=Low,0.074,0.605,1.659
+CO=High & RH=Low & Temp=High,Day=Weekday,0.057,0.952,1.357
+CO=High & RH=Low & Temp=High,Day=Weekday & Outlier=No,0.055,0.923,1.355
+CO=High & Outlier=No & RH=Low & Temp=High,Day=Weekday,0.055,0.95,1.355
+NOx=Med & Season=Summer & Temp=High,Day=Weekday & Outlier=No,0.053,0.906,1.33
+CO=High & Time=MorningRush,Day=Weekday,0.056,0.928,1.324
+NOx=Med & Season=Summer,Day=Weekday & Outlier=No,0.056,0.898,1.319
+CO=High & Outlier=No & Time=MorningRush,Day=Weekday,0.053,0.925,1.319
+NOx=Med & Season=Summer & Temp=High,Day=Weekday,0.053,0.913,1.302
+NOx=Med & Outlier=No & Season=Summer & Temp=High,Day=Weekday,0.053,0.912,1.301
+CO=High & Time=MorningRush,Day=Weekday & Outlier=No,0.053,0.883,1.297
+CO=High & Temp=High,Day=Weekday,0.09,0.908,1.295
+CO=High & RH=Low,Day=Weekday,0.084,0.905,1.29
+NOx=Med & Season=Summer,Day=Weekday,0.056,0.905,1.29
+CO=High & Outlier=No & Temp=High,Day=Weekday,0.085,0.905,1.29
+NOx=Med & Outlier=No & Season=Summer,Day=Weekday,0.056,0.904,1.289
+CO=High & Outlier=No & RH=Low,Day=Weekday,0.081,0.902,1.286
+CO=High & RH=Low,Day=Weekday & Outlier=No,0.081,0.876,1.286
+NOx=Med & RH=Low & Temp=High,Day=Weekday & Outlier=No,0.072,0.865,1.27
+CO=Med & RH=Low & Temp=High & Time=Midday,Day=Weekday & Outlier=No,0.051,0.863,1.267
+CO=High & Temp=High,Day=Weekday & Outlier=No,0.085,0.862,1.265
+NOx=High & Temp=High,Day=Weekday,0.057,0.887,1.264
+NOx=High & Outlier=No & Temp=High,Day=Weekday,0.053,0.881,1.256
+CO=High & NOx=Med,Day=Weekday & Outlier=No,0.077,0.847,1.244
+CO=High & Season=Spring,Day=Weekday,0.087,0.87,1.24
+NOx=Med & RH=Low & Temp=High,Day=Weekday,0.072,0.869,1.238
+NOx=High & Time=MorningRush,Day=Weekday,0.057,0.868,1.238
+NOx=Med & Outlier=No & RH=Low & Temp=High,Day=Weekday,0.072,0.868,1.237
+CO=High & Outlier=No & Season=Spring,Day=Weekday,0.084,0.866,1.235
+CO=Med & RH=Low & Temp=High & Time=Midday,Day=Weekday,0.051,0.863,1.23
+CO=Med & Outlier=No & RH=Low & Temp=High & Time=Midday,Day=Weekday,0.051,0.863,1.23
+NOx=High & Outlier=No & Time=MorningRush,Day=Weekday,0.054,0.862,1.228
+NOx=Med & Temp=High,Day=Weekday & Outlier=No,0.091,0.834,1.225
+CO=High & Season=Spring,Day=Weekday & Outlier=No,0.084,0.834,1.224
+CO=High & NOx=High & Temp=Med,Day=Weekday,0.072,0.858,1.223
+CO=Med & Temp=High & Time=Midday,Day=Weekday & Outlier=No,0.056,0.832,1.222
+NOx=High & RH=Low,Day=Weekday,0.069,0.856,1.22
+CO=High & Time=Midday,Day=Weekday & Outlier=No,0.082,0.829,1.217
+CO=High & NOx=Med,Day=Weekday,0.077,0.854,1.217
+CO=High & NOx=Med & Outlier=No,Day=Weekday,0.077,0.853,1.215
+NOx=High & Outlier=No & RH=Low,Day=Weekday,0.066,0.851,1.213
+CO=High & NOx=High & Outlier=No & Temp=Med,Day=Weekday,0.067,0.85,1.212
+NOx=High & Season=Spring,Day=Weekday,0.057,0.849,1.211
+NOx=High & Temp=High,Day=Weekday & Outlier=No,0.053,0.822,1.207
+NOx=High & Time=MorningRush,Day=Weekday & Outlier=No,0.054,0.822,1.207
+CO=Med & RH=Low & Time=Midday,Day=Weekday & Outlier=No,0.071,0.821,1.206
+CO=High & Time=EveningRush,Day=Weekday,0.095,0.845,1.205
+NOx=High & RH=Low,Day=Weekday & Outlier=No,0.066,0.82,1.204
+NOx=High & Outlier=No & Season=Spring,Day=Weekday,0.053,0.843,1.202
+CO=High & NOx=High & Time=Midday,Day=Weekday & Outlier=No,0.061,0.818,1.201

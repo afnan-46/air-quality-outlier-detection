@@ -1,0 +1,4 @@
+Algorithm,Clusters,Noise points,Silhouette,Needs k?,Handles outliers
+k-Means (k=3),3,0,0.264,Yes,"No, outliers pull centroids"
+"Hierarchical Ward (k=3, sample)",3,0,0.199,Yes (cut level),No
+"DBSCAN (eps=1.04, minPts=16)",1,106,n/a (1 cluster),No,"Yes, labels them noise"

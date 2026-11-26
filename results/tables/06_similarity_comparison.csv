@@ -1,0 +1,4 @@
+Measure,Same season %,Mean hour gap (h),Jaccard vs Euclidean
+euclidean,82.9,3.7,1.0
+manhattan,83.0,3.67,0.723
+cosine,83.2,3.64,0.432

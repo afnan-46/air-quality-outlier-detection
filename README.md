@@ -29,15 +29,15 @@ Python 3.10 or newer.
 pip install -r requirements.txt
 ```
 
-In **Google Colab**, everything except `mlxtend` is preinstalled. Uncomment and run the first code cell of the notebook (`!pip install -q mlxtend`).
+The notebook was run on **Kaggle**, where all packages are preinstalled. Add the UCI Air Quality dataset as a Kaggle input; the first code cell finds `AirQualityUCI.csv` and sets up the folders.
 
 ## 3. How to run
 
 **Option A: notebook (recommended)**
 ```bash
-jupyter notebook notebooks/project_analysis.ipynb
+jupyter notebook notebooks/cse477_project.ipynb
 ```
-Then choose *Run All*. In Colab, upload or mount this whole folder, set the path in the first code cell, and choose *Runtime > Run all*.
+Then choose *Run All*. On Kaggle, attach the dataset and choose *Run All*. When running locally, skip the first code cell (it uses Kaggle paths).
 
 **Option B: script**
 ```bash
@@ -66,7 +66,7 @@ Both read `data/original/AirQualityUCI.csv` and write everything into `data/clea
 | `results/figures/` | 21 figures (`01_missing_values.png` ... `21_sensor_drift.png`) |
 | `results/tables/` | 21 CSV tables (data quality, statistics, detector agreement, cluster profiles, classification results, association rules, ...) |
 | `results/results.json` | every number quoted in the report |
-| `report/project_report.pdf` | research-style report |
+| `report/project_report.pdf` | research report (29 pages, IEEE references) |
 | `presentation/` | final presentation slides |
 
 Headline results: 216 consensus outliers (2.4% of hours), of which 102 are real pollution events, 62 clean-air episodes, 52 unusual combinations, and 0 sensor errors. k-Means (k = 3) silhouette is 0.264 with and without outliers. The Decision Tree reaches 0.850 accuracy / 0.848 macro F1 on a random split and 0.736 on a chronological split, a drop explained by a 34% drift in the NOx sensor.
@@ -78,7 +78,7 @@ CSE477_Group7_Outlier_Hunters/
 ├── data/
 │   ├── original/AirQualityUCI.csv
 │   └── cleaned/
-├── notebooks/project_analysis.ipynb
+├── notebooks/cse477_project.ipynb
 ├── src/analysis.py
 ├── results/
 │   ├── figures/
@@ -90,6 +90,6 @@ CSE477_Group7_Outlier_Hunters/
 └── README.md
 ```
 
-## Acknowledgements
+## Libraries
 
-Libraries: pandas, NumPy, SciPy, scikit-learn, matplotlib, seaborn, mlxtend. AI assistance (Claude) was used for learning, code drafting and debugging, as allowed by the course guideline; all members have reviewed and can explain the analysis.
+pandas, NumPy, SciPy, scikit-learn, matplotlib, seaborn, mlxtend.
